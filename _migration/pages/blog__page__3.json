@@ -1,0 +1,661 @@
+{
+  "url": "https://jacobgaehring.com/blog/page/3/",
+  "final_url": "https://jacobgaehring.com/blog/page/3/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:21:55Z",
+  "title": "Blog - Page 3 of 5 - Digital Marketing and E-Commerce Expert",
+  "meta_description": "",
+  "canonical": "https://jacobgaehring.com/blog/page/3/",
+  "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Blog - Page 3 of 5 - Digital Marketing and E-Commerce Expert",
+    "og:url": "https://jacobgaehring.com/blog/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "other_meta": {
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "WebPage",
+            "CollectionPage"
+          ],
+          "@id": "https://jacobgaehring.com/blog/",
+          "url": "https://jacobgaehring.com/blog/page/3/",
+          "name": "Blog - Page 3 of 5 - Digital Marketing and E-Commerce Expert",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "datePublished": "2025-02-04T01:47:46+00:00",
+          "dateModified": "2025-02-04T01:47:48+00:00",
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/blog/page/3/#breadcrumb"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/blog/page/3/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Wix to Squarespace Migration",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Magento to WooCommerce Migration",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "BigCommerce to Shopify Migration",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "How to Migrate and Manage Bundles: The Essential Guide",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Integrating POS and Online Orders: A Complete Guide",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Assess Your Current Systems: A Comprehensive Guide for Businesses",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "blog",
+    "paged",
+    "paged-3",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-body",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "osx",
+    "et_pb_gutters3",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "blog"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/assess-your-current-systems-a-comprehensive-guide-for-businesses/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/blog/page/2/?et_blog=",
+      "https://jacobgaehring.com/category/ecommerce/",
+      "https://jacobgaehring.com/category/small-business/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/e-commerce-platform-migration-comprehensive-guide/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/how-to-migrate-and-manage-bundles-a-comprehensive-guide/",
+      "https://jacobgaehring.com/integrating-pos-and-online-orders-a-complete-guide/",
+      "https://jacobgaehring.com/magento-to-woocommerce-migration/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "https://jacobgaehring.com/wix-to-squarespace-migration/"
+    ],
+    "external": [],
+    "media": []
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/wix-to-squarespace-migration/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1065.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/wix-to-squarespace-migration/",
+      "text": "Wix to Squarespace Migration",
+      "kind": "internal",
+      "placement": "article#post-1065.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "article#post-1065.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/small-business/",
+      "text": "Small Business",
+      "kind": "internal",
+      "placement": "article#post-1065.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/magento-to-woocommerce-migration/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1067.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/magento-to-woocommerce-migration/",
+      "text": "Magento to WooCommerce Migration",
+      "kind": "internal",
+      "placement": "article#post-1067.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "article#post-1067.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/e-commerce-platform-migration-comprehensive-guide/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1069.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/e-commerce-platform-migration-comprehensive-guide/",
+      "text": "BigCommerce to Shopify Migration",
+      "kind": "internal",
+      "placement": "article#post-1069.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "article#post-1069.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/how-to-migrate-and-manage-bundles-a-comprehensive-guide/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1075.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/how-to-migrate-and-manage-bundles-a-comprehensive-guide/",
+      "text": "How to Migrate and Manage Bundles: The Essential Guide",
+      "kind": "internal",
+      "placement": "article#post-1075.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "article#post-1075.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/integrating-pos-and-online-orders-a-complete-guide/",
+      "text": "Integrating POS and Online Orders: A Complete Guide",
+      "kind": "internal",
+      "placement": "article#post-1081.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "article#post-1081.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/assess-your-current-systems-a-comprehensive-guide-for-businesses/",
+      "text": "Assess Your Current Systems: A Comprehensive Guide for Businesses",
+      "kind": "internal",
+      "placement": "article#post-1090.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/small-business/",
+      "text": "Small Business",
+      "kind": "internal",
+      "placement": "article#post-1090.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/page/2/?et_blog=",
+      "text": "Next Entries »",
+      "kind": "internal",
+      "placement": "body"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-25-12.08.30-A-realistic-and-professional-landscape-oriented-image-of-a-person-using-a-laptop-in-a-clean-workspace.-The-persons-hands-are-on-the-keyboard-but-the-400x250.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-25-12.08.30-A-realistic-and-professional-landscape-oriented-image-of-a-person-using-a-laptop-in-a-clean-workspace.-The-persons-hands-are-on-the-keyboard-but-the.webp 479w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-25-12.08.30-A-realistic-and-professional-landscape-oriented-image-of-a-person-using-a-laptop-in-a-clean-workspace.-The-persons-hands-are-on-the-keyboard-but-the-400x250.webp 480w ",
+      "alt": "Wix to Squarespace Migration",
+      "width": "400",
+      "height": "250",
+      "caption": "",
+      "section": "article#post-1065.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-29-20.06.20-A-Pixar-style-vibrant-and-whimsical-landscape-oriented-illustration-representing-eCommerce.-The-scene-features-a-modern-small-business-owner-in-a-coz-400x250.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-29-20.06.20-A-Pixar-style-vibrant-and-whimsical-landscape-oriented-illustration-representing-eCommerce.-The-scene-features-a-modern-small-business-owner-in-a-coz.webp 479w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-29-20.06.20-A-Pixar-style-vibrant-and-whimsical-landscape-oriented-illustration-representing-eCommerce.-The-scene-features-a-modern-small-business-owner-in-a-coz-400x250.webp 480w ",
+      "alt": "Magento to WooCommerce Migration",
+      "width": "400",
+      "height": "250",
+      "caption": "",
+      "section": "article#post-1067.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-23-15.07.46-A-realistic-landscape-image-of-an-e-commerce-business-in-action.-The-scene-shows-a-modern-warehouse-with-shelves-filled-with-neatly-packed-boxes-ready-400x250.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-23-15.07.46-A-realistic-landscape-image-of-an-e-commerce-business-in-action.-The-scene-shows-a-modern-warehouse-with-shelves-filled-with-neatly-packed-boxes-ready.webp 479w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-23-15.07.46-A-realistic-landscape-image-of-an-e-commerce-business-in-action.-The-scene-shows-a-modern-warehouse-with-shelves-filled-with-neatly-packed-boxes-ready-400x250.webp 480w ",
+      "alt": "BigCommerce to Shopify Migration",
+      "width": "400",
+      "height": "250",
+      "caption": "",
+      "section": "article#post-1069.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-29-20.55.52-A-Pixar-style-vibrant-landscape-oriented-illustration-representing-the-migration-and-management-of-product-bundles-in-eCommerce.-The-scene-features-a-400x250.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-29-20.55.52-A-Pixar-style-vibrant-landscape-oriented-illustration-representing-the-migration-and-management-of-product-bundles-in-eCommerce.-The-scene-features-a.webp 479w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-29-20.55.52-A-Pixar-style-vibrant-landscape-oriented-illustration-representing-the-migration-and-management-of-product-bundles-in-eCommerce.-The-scene-features-a-400x250.webp 480w ",
+      "alt": "How to Migrate and Manage Bundles: The Essential Guide",
+      "width": "400",
+      "height": "250",
+      "caption": "",
+      "section": "article#post-1075.et_pb_post",
+      "classes": ""
+    }
+  ],
+  "forms": [],
+  "buttons": [],
+  "iframes": [],
+  "videos": [],
+  "embeds": {
+    "youtube": false,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_section et_pb_section_0_tb_body et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_body",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_body"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "et_pb_code": 1,
+      "et_pb_text": 1,
+      "et_pb_with_border": 1
+    },
+    "modules": [
+      {
+        "type": "et_pb_with_border",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "cal",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-dynamic-late-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "easypiechart-js",
+      "et-boc",
+      "et-builder-googlefonts-inline",
+      "et-builder-modules-script-sticky-js",
+      "et-builder-modules-script-sticky-js-extra",
+      "et-core-common-js",
+      "et-core-unified-cpt-deferred-1450-cached-inline-styles",
+      "et-core-unified-cpt-deferred-1547-cached-inline-styles",
+      "et-critical-inline-css",
+      "et-divi-customizer-global-cached-inline-styles",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "exit-intent-js",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "logo",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "mediaelement-core-js",
+      "mediaelement-core-js-before",
+      "mediaelement-css",
+      "mediaelement-js-extra",
+      "mediaelement-migrate-js",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "post-1065",
+      "post-1067",
+      "post-1069",
+      "post-1075",
+      "post-1081",
+      "post-1090",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "salvattore-js",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-css",
+      "wp-block-library-theme-inline-css",
+      "wp-mediaelement-css",
+      "wp-mediaelement-js"
+    ],
+    "custom_classes_sample": [
+      "alignleft",
+      "alignright",
+      "blog",
+      "calendly-inline-widget",
+      "category-ecommerce",
+      "category-small-business",
+      "clearfix",
+      "closed",
+      "container",
+      "current-menu-item",
+      "current_page_item",
+      "current_page_parent",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-collapse-submenu-mobile",
+      "dipi-custom-archive-page",
+      "dipi-fix-search-icon",
+      "dipi-mobile-menu-fullscreen",
+      "entry-featured-image-url",
+      "entry-title",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--body",
+      "et-l--footer",
+      "et-last-child",
+      "et-tb-has-body",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "osx",
+      "pagination",
+      "post",
+      "select_page",
+      "status-publish",
+      "sub-menu",
+      "type-post",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/blog__page__3.md",
+  "raw_html_file": "raw/html/blog__page__3.html"
+}

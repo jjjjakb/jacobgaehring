@@ -1,0 +1,963 @@
+{
+  "url": "https://jacobgaehring.com/project/photography/",
+  "final_url": "https://jacobgaehring.com/project/photography/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:21:26Z",
+  "title": "PHOTOGRAPHY - Digital Marketing and E-Commerce Expert",
+  "meta_description": "",
+  "canonical": "https://jacobgaehring.com/project/photography/",
+  "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "PHOTOGRAPHY - Digital Marketing and E-Commerce Expert",
+    "og:url": "https://jacobgaehring.com/project/photography/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "6 minutes"
+  },
+  "other_meta": {
+    "article:modified_time": "2025-02-03T05:26:41+00:00",
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://jacobgaehring.com/project/photography/",
+          "url": "https://jacobgaehring.com/project/photography/",
+          "name": "PHOTOGRAPHY - Digital Marketing and E-Commerce Expert",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "datePublished": "2019-10-29T20:55:31+00:00",
+          "dateModified": "2025-02-03T05:26:41+00:00",
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/project/photography/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://jacobgaehring.com/project/photography/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/project/photography/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Projects",
+              "item": "https://jacobgaehring.com/project/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "PHOTOGRAPHY"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": "PHOTOGRAPHY",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "LIFESTYLE",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "PRODUCT PHOTOGRAPHY",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "DIAMONDS BY NOIRE",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "BLU SCARPA",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "MODERN MONARCHIE",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "project-template-default",
+    "single",
+    "single-project",
+    "postid-533",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "osx",
+    "et_pb_gutters3",
+    "et_pb_pagebuilder_layout",
+    "et_right_sidebar",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "single",
+    "single-project"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+    ],
+    "external": [
+      "https://www.bluscarpa.com/",
+      "https://www.modernmonarchie.com/"
+    ],
+    "media": []
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://www.bluscarpa.com/",
+      "text": "BLU SCARPA",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.bluscarpa.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.bluscarpa.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.bluscarpa.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.bluscarpa.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.modernmonarchie.com/",
+      "text": "MODERN MONARCHIE",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.modernmonarchie.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.modernmonarchie.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.modernmonarchie.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    },
+    {
+      "href": "https://www.modernmonarchie.com/",
+      "text": "",
+      "kind": "external",
+      "placement": "article#post-533.et_pb_post"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/IMG_9261_lqgqqj.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/IMG_9261_lqgqqj.jpg 640w, https://jacobgaehring.com/wp-content/uploads/2019/07/IMG_9261_lqgqqj-300x283.jpg 300w",
+      "alt": "",
+      "width": "640",
+      "height": "603",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-37"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/IMG_4181.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/IMG_4181.png 1280w, https://jacobgaehring.com/wp-content/uploads/2019/10/IMG_4181-980x772.png 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/IMG_4181-480x378.png 480w",
+      "alt": "",
+      "width": "1280",
+      "height": "1008",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-415"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/unspecified-6-1.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/unspecified-6-1.jpg 1218w, https://jacobgaehring.com/wp-content/uploads/2019/07/unspecified-6-1-300x236.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2019/07/unspecified-6-1-768x605.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2019/07/unspecified-6-1-1024x807.jpg 1024w, https://jacobgaehring.com/wp-content/uploads/2019/07/unspecified-6-1-1080x851.jpg 1080w",
+      "alt": "",
+      "width": "1218",
+      "height": "960",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-40"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/IMG_9260_i5ts3r.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/IMG_9260_i5ts3r.jpg 640w, https://jacobgaehring.com/wp-content/uploads/2019/07/IMG_9260_i5ts3r-300x200.jpg 300w",
+      "alt": "",
+      "width": "640",
+      "height": "427",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-38"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/IMG_9262_xbicgk.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/IMG_9262_xbicgk.jpg 640w, https://jacobgaehring.com/wp-content/uploads/2019/10/IMG_9262_xbicgk-480x320.jpg 480w",
+      "alt": "",
+      "width": "640",
+      "height": "427",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-416"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/893990-47293774-IMG_9272.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/893990-47293774-IMG_9272.jpg 1800w, https://jacobgaehring.com/wp-content/uploads/2019/07/893990-47293774-IMG_9272-300x200.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2019/07/893990-47293774-IMG_9272-768x512.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2019/07/893990-47293774-IMG_9272-1024x683.jpg 1024w, https://jacobgaehring.com/wp-content/uploads/2019/07/893990-47293774-IMG_9272-1080x720.jpg 1080w",
+      "alt": "",
+      "width": "1800",
+      "height": "1200",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-39"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry2.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry2.jpg 2000w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry2-150x150.jpg 150w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry2-300x300.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry2-768x768.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry2-1024x1024.jpg 1024w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry2-1080x1080.jpg 1080w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-94"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/Jewelry6.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/Jewelry6.jpg 661w, https://jacobgaehring.com/wp-content/uploads/2019/10/Jewelry6-480x480.jpg 480w",
+      "alt": "",
+      "width": "661",
+      "height": "661",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-541"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7.jpg 2000w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7-150x150.jpg 150w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7-300x300.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7-768x768.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7-1024x1024.jpg 1024w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7-1080x1080.jpg 1080w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-81"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry16.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry16.jpg 2000w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry16-150x150.jpg 150w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry16-300x300.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry16-768x768.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry16-1024x1024.jpg 1024w, https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry16-1080x1080.jpg 1080w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-95"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_rightview.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_rightview.jpg 1000w, https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_rightview-980x980.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_rightview-480x480.jpg 480w",
+      "alt": "",
+      "width": "1000",
+      "height": "1000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-539"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/Scarpa_hat_rightview.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/Scarpa_hat_rightview.png 2000w, https://jacobgaehring.com/wp-content/uploads/2019/07/Scarpa_hat_rightview-150x150.png 150w, https://jacobgaehring.com/wp-content/uploads/2019/07/Scarpa_hat_rightview-300x300.png 300w, https://jacobgaehring.com/wp-content/uploads/2019/07/Scarpa_hat_rightview-768x768.png 768w, https://jacobgaehring.com/wp-content/uploads/2019/07/Scarpa_hat_rightview-1024x1024.png 1024w, https://jacobgaehring.com/wp-content/uploads/2019/07/Scarpa_hat_rightview-1080x1080.png 1080w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-97"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_DBLview-1.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_DBLview-1.jpg 1000w, https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_DBLview-1-980x980.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/Scarpa_DBLview-1-480x480.jpg 480w",
+      "alt": "",
+      "width": "1000",
+      "height": "1000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-538"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/ScarpaLoafer_DBLview-copy.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/ScarpaLoafer_DBLview-copy.jpg 1000w, https://jacobgaehring.com/wp-content/uploads/2019/10/ScarpaLoafer_DBLview-copy-980x980.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/ScarpaLoafer_DBLview-copy-480x480.jpg 480w",
+      "alt": "",
+      "width": "1000",
+      "height": "1000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-540"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat1_top.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat1_top.jpg 2000w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat1_top-1280x1280.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat1_top-980x980.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat1_top-480x480.jpg 480w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-544"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat7_top.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat7_top.jpg 2000w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat7_top-1280x1280.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat7_top-980x980.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat7_top-480x480.jpg 480w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-547"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat2_side.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat2_side.jpg 2000w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat2_side-1280x1280.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat2_side-980x980.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat2_side-480x480.jpg 480w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-545"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat10_front.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/10/hat10_front.jpg 2000w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat10_front-1280x1280.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat10_front-980x980.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2019/10/hat10_front-480x480.jpg 480w",
+      "alt": "",
+      "width": "2000",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-533.et_pb_post",
+      "classes": "wp-image-546"
+    }
+  ],
+  "forms": [],
+  "buttons": [],
+  "iframes": [],
+  "videos": [],
+  "embeds": {
+    "youtube": false,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_section et_pb_section_0 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0 et_animated",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_0",
+              "et_pb_column_1_2 et_pb_column_1 et_pb_column_empty"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_1",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_2",
+              "et_pb_column_1_2 et_pb_column_3 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_2 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_4",
+              "et_pb_column_1_2 et_pb_column_5"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_3",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_6 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_4",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_7",
+              "et_pb_column_1_2 et_pb_column_8 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_5",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_9",
+              "et_pb_column_1_2 et_pb_column_10 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_6",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_11",
+              "et_pb_column_1_2 et_pb_column_12"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_7",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_13 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_8",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_14",
+              "et_pb_column_1_2 et_pb_column_15 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_9",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_16",
+              "et_pb_column_1_2 et_pb_column_17"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_2 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_10",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_18",
+              "et_pb_column_1_2 et_pb_column_19 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_11",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_20",
+              "et_pb_column_1_2 et_pb_column_21"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "et_pb_code": 1,
+      "et_pb_image": 18,
+      "et_pb_text": 10
+    },
+    "modules": [
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_clickable"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "cal",
+      "comment-reply-js",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-dynamic-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "et-boc",
+      "et-builder-googlefonts-inline",
+      "et-core-common-js",
+      "et-core-unified-533-cached-inline-styles",
+      "et-core-unified-tb-1450-533-cached-inline-styles",
+      "et-core-unified-tb-1450-533-cached-inline-styles-2",
+      "et-core-unified-tb-1450-deferred-533-cached-inline-styles-2",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "exit-intent-js",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "logo",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "post-533",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-theme-inline-css"
+    ],
+    "custom_classes_sample": [
+      "calendly-inline-widget",
+      "clearfix",
+      "closed",
+      "container",
+      "current-menu-ancestor",
+      "current-menu-item",
+      "current-menu-parent",
+      "current_page_parent",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-collapse-submenu-mobile",
+      "dipi-custom-archive-page",
+      "dipi-fix-search-icon",
+      "dipi-mobile-menu-fullscreen",
+      "entry-content",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--footer",
+      "et-l--post",
+      "et-last-child",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "hentry",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "osx",
+      "postid-533",
+      "project",
+      "project-template-default",
+      "select_page",
+      "single",
+      "single-project",
+      "status-publish",
+      "sub-menu",
+      "type-project",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/project__photography.md",
+  "raw_html_file": "raw/html/project__photography.html"
+}

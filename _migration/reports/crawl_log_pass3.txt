@@ -1,0 +1,8 @@
+nohup: ignoring input
+resume: skipping 148 already-archived pages
+[  1] 404 https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-06.jpg
+[  2] 404 https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-05.jpg
+[  3] 404 https://jacobgaehring.com/et_body_layout/theme-builder-layout/
+[  4] 404 https://jacobgaehring.com/cdn-cgi/l/email-protection
+[  5] 404 https://jacobgaehring.com/blog/oregon-heritage-flour
+DONE. fetched=5 discovered=153

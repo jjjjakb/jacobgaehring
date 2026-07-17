@@ -1,0 +1,13 @@
+nohup: ignoring input
+  40/418 downloaded
+  80/418 downloaded
+  120/418 downloaded
+  160/418 downloaded
+  200/418 downloaded
+  240/418 downloaded
+  280/418 downloaded
+  320/418 downloaded
+  360/418 downloaded
+  400/418 downloaded
+DONE. total=418 ok=350 errors=68 dups=34
+by category: {'photography': 155, 'case-studies': 89, 'logos-icons': 14, 'videos': 1, 'pdfs': 1, 'branding-generated': 158}

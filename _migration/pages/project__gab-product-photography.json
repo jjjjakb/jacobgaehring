@@ -1,0 +1,1355 @@
+{
+  "url": "https://jacobgaehring.com/project/gab-product-photography/",
+  "final_url": "https://jacobgaehring.com/project/gab-product-photography/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:21:24Z",
+  "title": "Gab-Product Photography - Digital Marketing and E-Commerce Expert",
+  "meta_description": "",
+  "canonical": "https://jacobgaehring.com/project/gab-product-photography/",
+  "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Gab-Product Photography - Digital Marketing and E-Commerce Expert",
+    "og:url": "https://jacobgaehring.com/project/gab-product-photography/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert",
+    "og:image": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7-1024x1024.jpg",
+    "og:image:width": "1024",
+    "og:image:height": "1024",
+    "og:image:type": "image/jpeg"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "24 minutes"
+  },
+  "other_meta": {
+    "article:modified_time": "2019-07-27T18:02:18+00:00",
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://jacobgaehring.com/project/gab-product-photography/",
+          "url": "https://jacobgaehring.com/project/gab-product-photography/",
+          "name": "Gab-Product Photography - Digital Marketing and E-Commerce Expert",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://jacobgaehring.com/project/gab-product-photography/#primaryimage"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/project/gab-product-photography/#primaryimage"
+          },
+          "thumbnailUrl": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7.jpg",
+          "datePublished": "2019-07-27T17:25:52+00:00",
+          "dateModified": "2019-07-27T18:02:18+00:00",
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/project/gab-product-photography/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://jacobgaehring.com/project/gab-product-photography/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://jacobgaehring.com/project/gab-product-photography/#primaryimage",
+          "url": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7.jpg",
+          "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2019/07/Jewelry7.jpg",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/project/gab-product-photography/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Projects",
+              "item": "https://jacobgaehring.com/project/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gab-Product Photography"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "PRODUCT PHOTOGRAPHY",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Team",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Categories",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Creative Process",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Time Management",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "User Testing",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Market Research",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Team Management",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Product Features",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Minimal Design",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Responsive Design",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Creative Idea",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "User Experience Research",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Brand Redesign",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Web & App Development",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "A story in Research",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The numbers",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Projects",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Satisfied Clients",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Ongoing Projects",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Cups Of Coffee",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let’s Start Something new Say Hello!",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "project-template-default",
+    "single",
+    "single-project",
+    "postid-80",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "osx",
+    "et_pb_gutters3",
+    "et_pb_pagebuilder_layout",
+    "et_right_sidebar",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "single",
+    "single-project"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+    ],
+    "external": [],
+    "media": [
+      "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-05.jpg",
+      "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-06.jpg"
+    ]
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-06.jpg",
+      "text": "",
+      "kind": "media",
+      "placement": "article#post-80.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-05.jpg",
+      "text": "",
+      "kind": "media",
+      "placement": "article#post-80.et_pb_post"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-07.png",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/ipad-2.32.01-PM.png",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-12.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-08.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-13.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-10-1.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-11.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/MB-purefront-03-1.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2019/07/MB-purefront-03-1.png 1080w, https://jacobgaehring.com/wp-content/uploads/2019/07/MB-purefront-03-1-300x172.png 300w, https://jacobgaehring.com/wp-content/uploads/2019/07/MB-purefront-03-1-768x439.png 768w, https://jacobgaehring.com/wp-content/uploads/2019/07/MB-purefront-03-1-1024x586.png 1024w",
+      "alt": "",
+      "width": "1080",
+      "height": "618",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": "wp-image-92"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-06.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-06.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-05.jpg",
+      "srcset": "",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2019/07/home-office-01.jpg",
+      "srcset": "",
+      "alt": "(background image)",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-80.et_pb_post",
+      "classes": "et_pb_video_overlay",
+      "background": true
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://jacobgaehring.com/project/gab-product-photography/",
+      "method": "POST",
+      "id": "",
+      "classes": "et_pb_contact_form clearfix",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "et_pb_contact_name_0",
+          "id": "et_pb_contact_name_0",
+          "placeholder": "Name",
+          "required": false,
+          "label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "et_pb_contact_email_0",
+          "id": "et_pb_contact_email_0",
+          "placeholder": "Email Address",
+          "required": false,
+          "label": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "et_pb_contact_company_0",
+          "id": "et_pb_contact_company_0",
+          "placeholder": "Company Name",
+          "required": false,
+          "label": ""
+        },
+        {
+          "tag": "textarea",
+          "type": "",
+          "name": "et_pb_contact_message_0",
+          "id": "et_pb_contact_message_0",
+          "placeholder": "Message",
+          "required": false,
+          "label": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "et_pb_contactform_submit_0",
+          "id": "",
+          "placeholder": "",
+          "required": false,
+          "label": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "_wpnonce-et-pb-contact-form-submitted-0",
+          "id": "_wpnonce-et-pb-contact-form-submitted-0",
+          "placeholder": "",
+          "required": false,
+          "label": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "_wp_http_referer",
+          "id": "",
+          "placeholder": "",
+          "required": false,
+          "label": ""
+        }
+      ],
+      "buttons": [
+        "Send"
+      ],
+      "section": "article#post-80.et_pb_post"
+    }
+  ],
+  "buttons": [
+    {
+      "label": "Send",
+      "section": "article#post-80.et_pb_post",
+      "classes": "et_pb_contact_submit et_pb_button"
+    }
+  ],
+  "iframes": [
+    {
+      "src": "https://www.youtube.com/embed/1ALjCZkKuUM?feature=oembed",
+      "title": "Introducing Divi 3.0",
+      "section": "article#post-80.et_pb_post"
+    }
+  ],
+  "videos": [],
+  "embeds": {
+    "youtube": true,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_section et_pb_section_0 et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0 et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_1 et_animated",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_1",
+              "et_pb_column_1_4 et_pb_column_2",
+              "et_pb_column_1_4 et_pb_column_3"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_2 et_pb_fullwidth_section et_section_regular",
+        "rows": []
+      },
+      {
+        "classes": "et_pb_section et_pb_section_3 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_2 et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_4"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_3",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_5",
+              "et_pb_column_1_3 et_pb_column_6",
+              "et_pb_column_1_3 et_pb_column_7"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_4 et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_4 et_pb_row_fullwidth et_pb_gutters1",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_8",
+              "et_pb_column_1_2 et_pb_column_9"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_5 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_5",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_10",
+              "et_pb_column_1_2 et_pb_column_11"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_6 et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_6 et_pb_row_fullwidth et_pb_gutters2",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_12",
+              "et_pb_column_1_3 et_pb_column_13",
+              "et_pb_column_1_3 et_pb_column_14"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_7 et_pb_row_fullwidth et_pb_gutters2",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_15",
+              "et_pb_column_1_3 et_pb_column_16 et_pb_column_empty",
+              "et_pb_column_1_3 et_pb_column_17"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_8",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_18"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_7 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_9",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_19"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_8 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_10 et_pb_row_fullwidth et_pb_gutters1",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_20",
+              "et_pb_column_1_2 et_pb_column_21"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_9 et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_11",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_22",
+              "et_pb_column_1_2 et_pb_column_23"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_12 et_animated",
+            "columns": [
+              "et_pb_column_1_4 et_pb_column_24",
+              "et_pb_column_1_4 et_pb_column_25",
+              "et_pb_column_1_4 et_pb_column_26",
+              "et_pb_column_1_4 et_pb_column_27"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_10 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_13 et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_28"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_11 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_14 et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_29"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_15 et_pb_gutters1",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_30",
+              "et_pb_column_1_2 et_pb_column_31"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_12 et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_16 et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_32"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_17 et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_33"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "et_pb_blurb": 3,
+      "et_pb_code": 1,
+      "et_pb_contact_form_0": 1,
+      "et_pb_counters": 1,
+      "et_pb_image": 11,
+      "et_pb_number_counter": 4,
+      "et_pb_text": 27,
+      "et_pb_video": 1
+    },
+    "modules": [
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_blurb",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_blurb",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_blurb",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_counters",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_number_counter",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_number_counter",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_number_counter",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_number_counter",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_video",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_contact_form_0",
+        "id": "et_pb_contact_form_0",
+        "custom": [
+          "et_animated",
+          "clearfix"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "_wpnonce-et-pb-contact-form-submitted-0",
+      "cal",
+      "comment-reply-js",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-dynamic-css",
+      "divi-dynamic-late-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "easypiechart-js",
+      "et-boc",
+      "et-builder-googlefonts-cached-inline",
+      "et-core-common-js",
+      "et-core-unified-80-cached-inline-styles",
+      "et-core-unified-tb-1450-deferred-80-cached-inline-styles",
+      "et-critical-inline-css",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "et_pb_contact_company_0",
+      "et_pb_contact_email_0",
+      "et_pb_contact_form_0",
+      "et_pb_contact_message_0",
+      "et_pb_contact_name_0",
+      "exit-intent-js",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "logo",
+      "magnific-popup-js",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "post-80",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-theme-inline-css"
+    ],
+    "custom_classes_sample": [
+      "box-shadow-overlay",
+      "calendly-inline-widget",
+      "clearfix",
+      "closed",
+      "container",
+      "current_page_parent",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-collapse-submenu-mobile",
+      "dipi-custom-archive-page",
+      "dipi-fix-search-icon",
+      "dipi-mobile-menu-fullscreen",
+      "entry-content",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--footer",
+      "et-l--post",
+      "et-last-child",
+      "et-pb-contact-message",
+      "et-pb-icon",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "et-waypoint",
+      "has-box-shadow-overlay",
+      "has-post-thumbnail",
+      "hentry",
+      "input",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "osx",
+      "overlay",
+      "percent",
+      "percent-sign",
+      "percent-value",
+      "postid-80",
+      "project",
+      "project-template-default",
+      "project_category-product-photography",
+      "select_page",
+      "single",
+      "single-project",
+      "status-publish",
+      "sub-menu",
+      "title",
+      "type-project",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/project__gab-product-photography.md",
+  "raw_html_file": "raw/html/project__gab-product-photography.html"
+}

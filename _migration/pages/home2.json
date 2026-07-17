@@ -1,0 +1,429 @@
+{
+  "url": "https://jacobgaehring.com/home2/",
+  "final_url": "https://jacobgaehring.com/home2/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:18:10Z",
+  "title": "HOME2 - Digital Marketing and E-Commerce Expert",
+  "meta_description": "",
+  "canonical": "https://jacobgaehring.com/home2/",
+  "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "HOME2 - Digital Marketing and E-Commerce Expert",
+    "og:url": "https://jacobgaehring.com/home2/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "other_meta": {
+    "article:modified_time": "2019-10-21T23:51:08+00:00",
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://jacobgaehring.com/home2/",
+          "url": "https://jacobgaehring.com/home2/",
+          "name": "HOME2 - Digital Marketing and E-Commerce Expert",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "datePublished": "2019-10-16T21:40:03+00:00",
+          "dateModified": "2019-10-21T23:51:08+00:00",
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/home2/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://jacobgaehring.com/home2/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/home2/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "HOME2"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "page-template-default",
+    "page",
+    "page-id-343",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "et_pb_gutters3",
+    "et_pb_pagebuilder_layout",
+    "et_no_sidebar",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "page-template-default"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+    ],
+    "external": [],
+    "media": []
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    }
+  ],
+  "forms": [],
+  "buttons": [],
+  "iframes": [],
+  "videos": [],
+  "embeds": {
+    "youtube": false,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "et_pb_code": 1,
+      "et_pb_text": 1
+    },
+    "modules": [
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "cal",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "et-boc",
+      "et-builder-googlefonts-inline",
+      "et-core-common-js",
+      "et-core-unified-343-cached-inline-styles",
+      "et-core-unified-tb-1450-343-cached-inline-styles",
+      "et-core-unified-tb-1450-deferred-343-cached-inline-styles-2",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "exit-intent-js",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "logo",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "post-343",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-theme-inline-css"
+    ],
+    "custom_classes_sample": [
+      "calendly-inline-widget",
+      "clearfix",
+      "closed",
+      "container",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-collapse-submenu-mobile",
+      "dipi-custom-archive-page",
+      "dipi-fix-search-icon",
+      "dipi-mobile-menu-fullscreen",
+      "entry-content",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--footer",
+      "et-l--post",
+      "et-last-child",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "hentry",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "select_page",
+      "status-publish",
+      "sub-menu",
+      "type-page",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/home2.md",
+  "raw_html_file": "raw/html/home2.html"
+}

@@ -1,0 +1,1634 @@
+{
+  "url": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+  "final_url": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:18:19Z",
+  "title": "What Is Answer Engine Optimization (AEO)?",
+  "meta_description": "Discover how to get your site cited by AI and boost your traffic with expert Answer Engine Optimization (AEO) strategies and services.",
+  "canonical": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+  "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "What Is Answer Engine Optimization (AEO)?",
+    "og:description": "Discover how to get your site cited by AI and boost your traffic with expert Answer Engine Optimization (AEO) strategies and services.",
+    "og:url": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "7 minutes"
+  },
+  "other_meta": {
+    "article:modified_time": "2025-05-18T22:09:08+00:00",
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+          "url": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+          "name": "What Is Answer Engine Optimization (AEO)?",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "datePublished": "2025-05-18T21:10:23+00:00",
+          "dateModified": "2025-05-18T22:09:08+00:00",
+          "description": "Discover how to get your site cited by AI and boost your traffic with expert Answer Engine Optimization (AEO) strategies and services.",
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "What Is Answer Engine Optimization (AEO)?"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is AEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>AEO involves optimizing content to provide direct answers to user queries, making it more accessible to AI-powered search engines.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is AEO different from traditional SEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>AEO structures your content for direct answers that AI can easily extract, not just ranking for keywords. Schema, Q&#038;A formatting, and conversational language are key.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use AEO for eCommerce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Absolutely! Product FAQs, comparison tables, how-tos, and review summaries are all valuable for AEO. Get your product recommended as the answer!</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if I’m cited by AI engines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>We run manual and tool-based “brand queries” across the leading bots and track where your content appears as a quoted source.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will AEO hurt my Google rankings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>No—AEO is built on top of best-in-class SEO. In fact, many optimizations (like schema and answer formatting) improve your traditional rankings too.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the benefits of AEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Enhanced visibility in AI-driven search results, improved user engagement, and increased website traffic.</p>\n"
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "What Is Answer Engine Optimization (AEO)?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "",
+      "id": ""
+    },
+    {
+      "level": 1,
+      "text": "What Is Answer Engine Optimization (AEO)?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AEO: Make Your Brand the AI’s Answer",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Why AEO Matters in 2025 and Beyond",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Results That Speak for Themselves",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "576% Increase in Sales",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "35% Increase in Online Conversion Rate",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "50% Growth in Customer Retention",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "220% Boost in Online Sales",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "300% Increase in DTC Sales",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "14% Growth in Email Lists",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Our Answer Engine Optimization (AEO) Services",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "AEO Audit & Opportunity Report",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Content & Structured Data Optimization",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Answer Cluster Strategy",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "AEO Technical Excellence",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Ongoing AEO Monitoring & Updates",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Custom Chatbot Training",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Frequently Asked Questions About Answer Engine Optimization (AEO)",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Max Redefines Marketing Strategies Amid Traffic Declines",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "How to Optimize FAQ Pages for AI Search and AEO",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AEO for eCommerce — How Online Stores Can Win in AI-Driven Search",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AEO Startups Redefine AI Marketing Strategies",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Chatbots Transform Online Retail Experience",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Search Optimization — The New Frontier of Organic Visibility",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "How to Get Your Website Cited by ChatGPT (and Other AI Tools)",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Boosts Walkability and Retail Efficiency",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "page-template-default",
+    "page",
+    "page-id-1878",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "linux",
+    "et_pb_gutters3",
+    "et_pb_pagebuilder_layout",
+    "et_no_sidebar",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "page-template-default"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/aeo-for-ecommerce-how-online-stores-can-win-in-ai-driven-search/",
+      "https://jacobgaehring.com/aeo-startups-redefine-ai-marketing-strategies/",
+      "https://jacobgaehring.com/ai-boosts-walkability-and-retail-efficiency/",
+      "https://jacobgaehring.com/ai-chatbots-transform-online-retail-experience/",
+      "https://jacobgaehring.com/ai-max-redefines-marketing-strategies-amid-traffic-declines/",
+      "https://jacobgaehring.com/ai-search-optimization-the-new-frontier-of-organic-visibility/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/category/aeo/",
+      "https://jacobgaehring.com/category/ai-development/",
+      "https://jacobgaehring.com/category/ai-marketing/",
+      "https://jacobgaehring.com/category/ai-seo/",
+      "https://jacobgaehring.com/category/ai/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/how-to-get-your-website-cited-by-chatgpt-and-other-ai-tools/",
+      "https://jacobgaehring.com/how-to-optimize-faq-pages-for-ai-search-and-aeo/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+    ],
+    "external": [],
+    "media": []
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-max-redefines-marketing-strategies-amid-traffic-declines/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-seo/",
+      "text": "AI SEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-max-redefines-marketing-strategies-amid-traffic-declines/",
+      "text": "AI Max Redefines Marketing Strategies Amid Traffic Declines",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/how-to-optimize-faq-pages-for-ai-search-and-aeo/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/how-to-optimize-faq-pages-for-ai-search-and-aeo/",
+      "text": "How to Optimize FAQ Pages for AI Search and AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/aeo-for-ecommerce-how-online-stores-can-win-in-ai-driven-search/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/aeo-for-ecommerce-how-online-stores-can-win-in-ai-driven-search/",
+      "text": "AEO for eCommerce — How Online Stores Can Win in AI-Driven Search",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/aeo-startups-redefine-ai-marketing-strategies/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-development/",
+      "text": "AI Development",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-seo/",
+      "text": "AI SEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/aeo-startups-redefine-ai-marketing-strategies/",
+      "text": "AEO Startups Redefine AI Marketing Strategies",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-chatbots-transform-online-retail-experience/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-development/",
+      "text": "AI Development",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-seo/",
+      "text": "AI SEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-chatbots-transform-online-retail-experience/",
+      "text": "AI Chatbots Transform Online Retail Experience",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-search-optimization-the-new-frontier-of-organic-visibility/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-search-optimization-the-new-frontier-of-organic-visibility/",
+      "text": "AI Search Optimization — The New Frontier of Organic Visibility",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/how-to-get-your-website-cited-by-chatgpt-and-other-ai-tools/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/how-to-get-your-website-cited-by-chatgpt-and-other-ai-tools/",
+      "text": "How to Get Your Website Cited by ChatGPT (and Other AI Tools)",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-boosts-walkability-and-retail-efficiency/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-development/",
+      "text": "AI Development",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-boosts-walkability-and-retail-efficiency/",
+      "text": "AI Boosts Walkability and Retail Efficiency",
+      "kind": "internal",
+      "placement": "article#post-1878"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM.png 1536w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM-1280x853.png 1280w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM-980x653.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM-480x320.png 480w",
+      "alt": "Answer Engine Optimization illustration with search input, AI chatbot, and validated answer result, representing the AEO workflow.",
+      "width": "1536",
+      "height": "1024",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-1890"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM.png 1536w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM-1280x853.png 1280w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM-980x653.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_24_41-PM-480x320.png 480w",
+      "alt": "Answer Engine Optimization illustration with search input, AI chatbot, and validated answer result, representing the AEO workflow.",
+      "width": "1536",
+      "height": "1024",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-1890"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/accelya-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/accelya-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/accelya-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-731 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/BLUSCARPA-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/BLUSCARPA-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/BLUSCARPA-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-732 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/CWA-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/CWA-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/CWA-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-733 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/MDBlogo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/MDBlogo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/MDBlogo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-734 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/TB-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/TB-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/TB-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-735 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_34_30-PM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_34_30-PM.png 1536w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_34_30-PM-1280x853.png 1280w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_34_30-PM-980x653.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_34_30-PM-480x320.png 480w",
+      "alt": "Illustration of a person entering a search query on a laptop, an AI assistant processing it, and delivering a direct answer above a stack of ignored search results.",
+      "width": "1536",
+      "height": "1024",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-1891"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_37_08-PM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_37_08-PM.png 1536w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_37_08-PM-1280x853.png 1280w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_37_08-PM-980x653.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-18-2025-11_37_08-PM-480x320.png 480w",
+      "alt": "Why AEO Matters in 2025 and Beyond",
+      "width": "1536",
+      "height": "1024",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-1900"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-891"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-890"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-892"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-300x240.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-1024x819.jpg 1024w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-905"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-300x240.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-1024x819.jpg 1024w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-905"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-image-907"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_20_10-AM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_20_10-AM.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_20_10-AM.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_20_10-AM.png 1024w",
+      "alt": "How to optimize FAQ pages for AI search",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_07_34-AM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_07_34-AM.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_07_34-AM.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_07_34-AM.png 1024w",
+      "alt": "AEO for Ecommerce",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png 1024w",
+      "alt": "AEO Startups Redefine AI Marketing Strategies",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_12_48-AM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_12_48-AM.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_12_48-AM.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_12_48-AM.png 1024w",
+      "alt": "AI Search Optimization",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_17_24-AM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_17_24-AM.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_17_24-AM.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-19-2025-12_17_24-AM.png 1024w",
+      "alt": "How to get your website cited by ChatGPT",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "article#post-1878",
+      "classes": "wp-post-image"
+    }
+  ],
+  "forms": [],
+  "buttons": [],
+  "iframes": [],
+  "videos": [],
+  "embeds": {
+    "youtube": false,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_0 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_0",
+              "et_pb_column_1_2 et_pb_column_1"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_1 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_2",
+              "et_pb_column_1_2 et_pb_column_3"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_1 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_2",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_4"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_7 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_3 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_2_5 et_pb_column_5",
+              "et_pb_column_3_5 et_pb_column_6"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_4 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_3_5 et_pb_column_7",
+              "et_pb_column_2_5 et_pb_column_8"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_5",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_9"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_6 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_10",
+              "et_pb_column_1_3 et_pb_column_11",
+              "et_pb_column_1_3 et_pb_column_12"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_7 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_13",
+              "et_pb_column_1_3 et_pb_column_14",
+              "et_pb_column_1_3 et_pb_column_15"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_8 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_8 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_3_5 et_pb_column_16",
+              "et_pb_column_2_5 et_pb_column_17 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_9 et_animated",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_18",
+              "et_pb_column_1_2 et_pb_column_19"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_10 et_animated",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_20",
+              "et_pb_column_1_2 et_pb_column_21"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_11 et_animated",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_22",
+              "et_pb_column_1_2 et_pb_column_23"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_9 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_12 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_2_3 et_pb_column_24",
+              "et_pb_column_1_3 et_pb_column_25 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_13",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_26"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_10 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_14",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_27"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "dipi_blog_slider": 1,
+      "dipi_carousel": 1,
+      "dipi_carousel_child": 5,
+      "dipi_tile_scroll": 2,
+      "et_pb_button_module_wrapper": 5,
+      "et_pb_code": 1,
+      "et_pb_image": 10,
+      "et_pb_text": 33,
+      "et_pb_with_border": 1
+    },
+    "modules": [
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_tile_scroll",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_tile_scroll",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_carousel",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_with_border",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_blog_slider",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "block-yui_3_17_2_1_1684342817794_58438",
+      "cal",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_animate-css",
+      "dipi_blog_slider_public-js",
+      "dipi_carousel_public-js",
+      "dipi_faq_public-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "dipi_swiper-css",
+      "dipi_swiper-js",
+      "dipi_tile_scroll_public-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-dynamic-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "et-boc",
+      "et-builder-googlefonts-inline",
+      "et-core-common-js",
+      "et-core-unified-1878-cached-inline-styles",
+      "et-core-unified-tb-1450-1878-cached-inline-styles",
+      "et-core-unified-tb-1450-1878-cached-inline-styles-2",
+      "et-core-unified-tb-1450-deferred-1878-cached-inline-styles-2",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "exit-intent-js",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "logo",
+      "magnific-popup-css",
+      "magnific-popup-js",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "post-1878",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-theme-inline-css"
+    ],
+    "custom_classes_sample": [
+      "anim_direct_row",
+      "anim_start_left",
+      "body-02",
+      "box-shadow-overlay",
+      "calendly-inline-widget",
+      "category-aeo",
+      "category-ai",
+      "category-ai-development",
+      "category-ai-marketing",
+      "category-ai-seo",
+      "clearfix",
+      "closed",
+      "container",
+      "current-menu-item",
+      "current_page_item",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-blog-post",
+      "dipi-blog-post-overlay",
+      "dipi-blog-post-overlay-link",
+      "dipi-blog-slider-main",
+      "dipi-blog-slider-wrapper",
+      "dipi-button-wrapper",
+      "dipi-c-img",
+      "dipi-carousel-child-wrapper",
+      "dipi-carousel-image",
+      "dipi-carousel-main",
+      "dipi-carousel-wrapper",
+      "dipi-categories",
+      "dipi-collapse-submenu-mobile",
+      "dipi-content-text",
+      "dipi-custom-archive-page",
+      "dipi-desc",
+      "dipi-entry-featured-image-url",
+      "dipi-entry-title",
+      "dipi-faq-content",
+      "dipi-faq-entry",
+      "dipi-faq-icon-closed",
+      "dipi-faq-icon-open",
+      "dipi-faq-title",
+      "dipi-faq-toggles",
+      "dipi-faq-wrapper",
+      "dipi-fix-search-icon",
+      "dipi-image-wrap",
+      "dipi-mobile-menu-fullscreen",
+      "dipi-post-content",
+      "dipi-sbn0",
+      "dipi-sbp0",
+      "dipi-sp0",
+      "dipi-tile-scroll-content",
+      "dipi-tile-scroll-content-wrapper",
+      "dipi-tile-scroll-items",
+      "dipi-tile-scroll-overlay",
+      "dipi-zoomin",
+      "entry-content",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--footer",
+      "et-l--post",
+      "et-last-child",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "fe-block",
+      "fe-block-yui_3_17_2_1_1684342817794_58438",
+      "has-box-shadow-overlay",
+      "hentry",
+      "hero-text",
+      "hide_lightbox",
+      "hide_lightbox_phone",
+      "hide_lightbox_tablet",
+      "html-block",
+      "linux",
+      "loading",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "preSlide",
+      "preloading",
+      "select_page",
+      "show_on_hover",
+      "slideIn",
+      "sqs-block",
+      "sqs-block-content",
+      "sqs-block-html",
+      "sqs-html-content",
+      "status-publish",
+      "sub-menu",
+      "swiper-arrow-button",
+      "swiper-button-next",
+      "swiper-button-prev",
+      "swiper-container",
+      "swiper-container-horizontal",
+      "swiper-pagination",
+      "swiper-slide",
+      "type-page",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/what-is-answer-engine-optimization-aeo.md",
+  "raw_html_file": "raw/html/what-is-answer-engine-optimization-aeo.html"
+}

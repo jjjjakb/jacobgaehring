@@ -1,0 +1,123 @@
+{
+  "web-design": {
+    "cats": [],
+    "date": "2019-10-29",
+    "title": "WEB DESIGN"
+  },
+  "video-production": {
+    "cats": [],
+    "date": "2019-10-29",
+    "title": "VIDEO PRODUCTION"
+  },
+  "blu-scarpa-branding": {
+    "cats": [],
+    "date": "2019-10-29",
+    "title": "BLU SCARPA BRANDING"
+  },
+  "palm-tree-crew-coachella": {
+    "cats": [],
+    "date": "2019-10-29",
+    "title": "PALM TREE CREW COACHELLA"
+  },
+  "justin-jesso-tour-merch": {
+    "cats": [],
+    "date": "2019-10-29",
+    "title": "JUSTIN JESSO TOUR MERCH"
+  },
+  "photography": {
+    "cats": [],
+    "date": "2019-10-29",
+    "title": "PHOTOGRAPHY"
+  },
+  "logos": {
+    "cats": [],
+    "date": "2019-10-29",
+    "title": "LOGOS"
+  },
+  "gab-product-photography": {
+    "cats": [
+      "product-photography"
+    ],
+    "date": "2019-07-27",
+    "title": "Gab-Product Photography"
+  },
+  "joshua-wade-lifestyle": {
+    "cats": [
+      "lifestyle-photography"
+    ],
+    "date": "2019-07-27",
+    "title": "Joshua Wade-Lifestyle"
+  },
+  "product-design": {
+    "cats": [
+      "branding",
+      "product-development"
+    ],
+    "date": "2019-07-26",
+    "title": "PRODUCT DESIGN"
+  },
+  "del-toro-x-moda-operandi": {
+    "cats": [
+      "branding",
+      "product-development"
+    ],
+    "date": "2019-07-26",
+    "title": "Del Toro X Moda Operandi"
+  },
+  "palm-tree-crew-coachella-bandanas": {
+    "cats": [
+      "branding"
+    ],
+    "date": "2019-07-26",
+    "title": "Palm Tree Crew Coachella Bandanas"
+  },
+  "justin-jesso-merch": {
+    "cats": [
+      "branding"
+    ],
+    "date": "2019-07-26",
+    "title": "Justin Jesso Merch"
+  },
+  "hues": {
+    "cats": [
+      "logo-design"
+    ],
+    "date": "2019-07-26",
+    "title": "Hues"
+  },
+  "blu-scarpa": {
+    "cats": [
+      "logo-design"
+    ],
+    "date": "2019-07-26",
+    "title": "Blu Scarpa"
+  },
+  "limone": {
+    "cats": [
+      "logo-design"
+    ],
+    "date": "2019-07-26",
+    "title": "Limone"
+  },
+  "stch-media-group": {
+    "cats": [
+      "logo-design"
+    ],
+    "date": "2019-07-26",
+    "title": "Stch Media Group"
+  },
+  "the-stoop": {
+    "cats": [
+      "logo-design"
+    ],
+    "date": "2019-07-26",
+    "title": "The Stoop"
+  },
+  "kts-method": {
+    "cats": [
+      "logo-design"
+    ],
+    "date": "2019-07-26",
+    "title": "KT\u2019S Method"
+  }
+}

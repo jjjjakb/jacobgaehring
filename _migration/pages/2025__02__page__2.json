@@ -1,0 +1,918 @@
+{
+  "url": "https://jacobgaehring.com/2025/02/page/2/",
+  "final_url": "https://jacobgaehring.com/2025/02/page/2/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:21:52Z",
+  "title": "February 2025 - Page 2 of 4 - Digital Marketing and E-Commerce Expert",
+  "meta_description": "",
+  "canonical": "",
+  "meta_robots": "noindex, follow",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "website",
+    "og:title": "February 2025 - Page 2 of 4 - Digital Marketing and E-Commerce Expert",
+    "og:url": "https://jacobgaehring.com/2025/02/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image"
+  },
+  "other_meta": {
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://jacobgaehring.com/2025/02/",
+          "url": "https://jacobgaehring.com/2025/02/page/2/",
+          "name": "February 2025 - Page 2 of 4 - Digital Marketing and E-Commerce Expert",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/2025/02/page/2/#breadcrumb"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/2025/02/page/2/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Archives for February 2025"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 2,
+      "text": "The Ultimate Guide to Optimizing Product Pages for Better Conversions",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Exploring E-commerce Trends for 2025: Innovations Shaping the Future of Online Shopping",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI in Retail: Enhancing Customer Experiences",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI’s Role in Shaping Retail Experiences",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI’s Role in Retail: Real-Time Pricing and Personalization",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Recent Posts",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Recent Comments",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Archives",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Categories",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Meta",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "archive",
+    "date",
+    "paged",
+    "paged-2",
+    "date-paged-2",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "et_pb_gutters3",
+    "et_right_sidebar",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "archive"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/2024/08/",
+      "https://jacobgaehring.com/2025/01/",
+      "https://jacobgaehring.com/2025/02/",
+      "https://jacobgaehring.com/2025/02/page/3/",
+      "https://jacobgaehring.com/2025/05/",
+      "https://jacobgaehring.com/2025/09/",
+      "https://jacobgaehring.com/agentic-ai-cuts-ad-sales-time-by-30/",
+      "https://jacobgaehring.com/ai-boosts-ad-conversions-by-65-across-industries/",
+      "https://jacobgaehring.com/ai-in-retail-enhancing-customer-experiences/",
+      "https://jacobgaehring.com/ai-max-for-search-unveils-hidden-high-intent-queries/",
+      "https://jacobgaehring.com/ais-role-in-retail-real-time-pricing-and-personalization/",
+      "https://jacobgaehring.com/ais-role-in-shaping-retail-experiences/",
+      "https://jacobgaehring.com/amazons-ai-tools-redefine-ad-targeting-precision/",
+      "https://jacobgaehring.com/author/jacob/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/category/aeo/",
+      "https://jacobgaehring.com/category/ai-development/",
+      "https://jacobgaehring.com/category/ai-marketing/",
+      "https://jacobgaehring.com/category/ai-seo/",
+      "https://jacobgaehring.com/category/ai/",
+      "https://jacobgaehring.com/category/ecommerce/",
+      "https://jacobgaehring.com/category/local-seo/",
+      "https://jacobgaehring.com/category/seo/",
+      "https://jacobgaehring.com/category/small-business/",
+      "https://jacobgaehring.com/category/uncategorized/",
+      "https://jacobgaehring.com/category/web-design/",
+      "https://jacobgaehring.com/category/web-development/",
+      "https://jacobgaehring.com/category/wordpress/",
+      "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+      "https://jacobgaehring.com/comments/feed/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/exploring-e-commerce-trends-for-2025-innovations-shaping-the-future-of-online-shopping/",
+      "https://jacobgaehring.com/feed/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/the-ultimate-guide-to-optimizing-product-pages-for-better-conversions/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+    ],
+    "external": [
+      "https://jacobgaehring.com/wp-login.php",
+      "https://wordpress.org/"
+    ],
+    "media": []
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/the-ultimate-guide-to-optimizing-product-pages-for-better-conversions/",
+      "text": "The Ultimate Guide to Optimizing Product Pages for Better Conversions",
+      "kind": "internal",
+      "placement": "article#post-1601.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/author/jacob/",
+      "text": "Jacob",
+      "kind": "internal",
+      "placement": "article#post-1601.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/uncategorized/",
+      "text": "Uncategorized",
+      "kind": "internal",
+      "placement": "article#post-1601.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/exploring-e-commerce-trends-for-2025-innovations-shaping-the-future-of-online-shopping/",
+      "text": "Exploring E-commerce Trends for 2025: Innovations Shaping the Future of Online Shopping",
+      "kind": "internal",
+      "placement": "article#post-1600.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/author/jacob/",
+      "text": "Jacob",
+      "kind": "internal",
+      "placement": "article#post-1600.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/uncategorized/",
+      "text": "Uncategorized",
+      "kind": "internal",
+      "placement": "article#post-1600.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-in-retail-enhancing-customer-experiences/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1597.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-in-retail-enhancing-customer-experiences/",
+      "text": "AI in Retail: Enhancing Customer Experiences",
+      "kind": "internal",
+      "placement": "article#post-1597.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/author/jacob/",
+      "text": "Jacob",
+      "kind": "internal",
+      "placement": "article#post-1597.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/uncategorized/",
+      "text": "Uncategorized",
+      "kind": "internal",
+      "placement": "article#post-1597.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/ais-role-in-shaping-retail-experiences/",
+      "text": "",
+      "kind": "internal",
+      "placement": "article#post-1594.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/ais-role-in-shaping-retail-experiences/",
+      "text": "AI’s Role in Shaping Retail Experiences",
+      "kind": "internal",
+      "placement": "article#post-1594.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/author/jacob/",
+      "text": "Jacob",
+      "kind": "internal",
+      "placement": "article#post-1594.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/uncategorized/",
+      "text": "Uncategorized",
+      "kind": "internal",
+      "placement": "article#post-1594.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/ais-role-in-retail-real-time-pricing-and-personalization/",
+      "text": "AI’s Role in Retail: Real-Time Pricing and Personalization",
+      "kind": "internal",
+      "placement": "article#post-1593.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/author/jacob/",
+      "text": "Jacob",
+      "kind": "internal",
+      "placement": "article#post-1593.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/uncategorized/",
+      "text": "Uncategorized",
+      "kind": "internal",
+      "placement": "article#post-1593.et_pb_post"
+    },
+    {
+      "href": "https://jacobgaehring.com/2025/02/page/3/",
+      "text": "« Older Entries",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/2025/02/",
+      "text": "Next Entries »",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+      "text": "ChatGPT Instant Checkout: What Merchants Need to Know",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/amazons-ai-tools-redefine-ad-targeting-precision/",
+      "text": "Amazon’s AI Tools Redefine Ad Targeting Precision",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-max-for-search-unveils-hidden-high-intent-queries/",
+      "text": "AI Max for Search Unveils Hidden High-Intent Queries",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-boosts-ad-conversions-by-65-across-industries/",
+      "text": "AI Boosts Ad Conversions by 65% Across Industries",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/agentic-ai-cuts-ad-sales-time-by-30/",
+      "text": "Agentic AI Cuts Ad Sales Time by 30%",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/2025/09/",
+      "text": "September 2025",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/2025/05/",
+      "text": "May 2025",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/2025/02/",
+      "text": "February 2025",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/2025/01/",
+      "text": "January 2025",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/2024/08/",
+      "text": "August 2024",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-development/",
+      "text": "AI Development",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-seo/",
+      "text": "AI SEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/local-seo/",
+      "text": "Local SEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/seo/",
+      "text": "SEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/small-business/",
+      "text": "Small Business",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/uncategorized/",
+      "text": "Uncategorized",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/web-development/",
+      "text": "Web Development",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/wordpress/",
+      "text": "Wordpress",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/wp-login.php",
+      "text": "Log in",
+      "kind": "external",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/feed/",
+      "text": "Entries feed",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/comments/feed/",
+      "text": "Comments feed",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://wordpress.org/",
+      "text": "WordPress.org",
+      "kind": "external",
+      "placement": "body"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-2-1064x675.jpeg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-2-1064x675.jpeg 1080w, https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-2-480x1670.jpeg 480w",
+      "alt": "AI in Retail: Enhancing Customer Experiences",
+      "width": "1080",
+      "height": "675",
+      "caption": "",
+      "section": "article#post-1597.et_pb_post",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-1.jpeg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-1.jpeg 1080w, https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-1-980x530.jpeg 980w, https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-1-480x260.jpeg 480w",
+      "alt": "AI’s Role in Shaping Retail Experiences",
+      "width": "1080",
+      "height": "675",
+      "caption": "",
+      "section": "article#post-1594.et_pb_post",
+      "classes": ""
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://jacobgaehring.com/",
+      "method": "GET",
+      "id": "searchform",
+      "classes": "searchform",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "s",
+          "id": "s",
+          "placeholder": "",
+          "required": false,
+          "label": ""
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "name": "",
+          "id": "searchsubmit",
+          "placeholder": "",
+          "required": false,
+          "label": ""
+        }
+      ],
+      "buttons": [
+        "Search"
+      ],
+      "section": "body"
+    }
+  ],
+  "buttons": [],
+  "iframes": [],
+  "videos": [],
+  "embeds": {
+    "youtube": false,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "et_pb_code": 1,
+      "et_pb_text": 1
+    },
+    "modules": [
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "archives-2",
+      "cal",
+      "categories-2",
+      "content-area",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-dynamic-late-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "et-boc",
+      "et-builder-googlefonts-inline",
+      "et-builder-modules-script-sticky-js",
+      "et-builder-modules-script-sticky-js-extra",
+      "et-core-common-js",
+      "et-core-unified-cpt-deferred-1450-cached-inline-styles",
+      "et-critical-inline-css",
+      "et-divi-customizer-global-cached-inline-styles",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "exit-intent-js",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "left-area",
+      "logo",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "meta-2",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "post-1593",
+      "post-1594",
+      "post-1597",
+      "post-1600",
+      "post-1601",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "recent-comments-2",
+      "recent-posts-2",
+      "recentcomments",
+      "s",
+      "search-2",
+      "searchform",
+      "searchsubmit",
+      "sidebar",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-css",
+      "wp-block-library-theme-inline-css"
+    ],
+    "custom_classes_sample": [
+      "alignleft",
+      "alignright",
+      "archive",
+      "author",
+      "calendly-inline-widget",
+      "cat-item",
+      "cat-item-1",
+      "cat-item-17",
+      "cat-item-18",
+      "cat-item-19",
+      "cat-item-20",
+      "cat-item-25",
+      "cat-item-27",
+      "cat-item-29",
+      "cat-item-30",
+      "cat-item-31",
+      "cat-item-32",
+      "cat-item-34",
+      "cat-item-38",
+      "category-uncategorized",
+      "clearfix",
+      "closed",
+      "container",
+      "current_page_parent",
+      "date",
+      "date-paged-2",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-collapse-submenu-mobile",
+      "dipi-custom-archive-page",
+      "dipi-fix-search-icon",
+      "dipi-mobile-menu-fullscreen",
+      "entry-featured-image-url",
+      "entry-title",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--footer",
+      "et-last-child",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "pagination",
+      "post",
+      "published",
+      "screen-reader-text",
+      "searchform",
+      "select_page",
+      "status-publish",
+      "sub-menu",
+      "type-post",
+      "vcard",
+      "widget_archive",
+      "widget_categories",
+      "widget_meta",
+      "widget_recent_comments",
+      "widget_recent_entries",
+      "widget_search",
+      "widgettitle",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [
+    {
+      "id": "sidebar",
+      "classes": ""
+    },
+    {
+      "id": "search-2",
+      "classes": "et_pb_widget widget_search"
+    },
+    {
+      "id": "recent-posts-2",
+      "classes": "et_pb_widget widget_recent_entries"
+    },
+    {
+      "id": "recent-comments-2",
+      "classes": "et_pb_widget widget_recent_comments"
+    },
+    {
+      "id": "archives-2",
+      "classes": "et_pb_widget widget_archive"
+    },
+    {
+      "id": "categories-2",
+      "classes": "et_pb_widget widget_categories"
+    },
+    {
+      "id": "meta-2",
+      "classes": "et_pb_widget widget_meta"
+    }
+  ],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/2025__02__page__2.md",
+  "raw_html_file": "raw/html/2025__02__page__2.html"
+}

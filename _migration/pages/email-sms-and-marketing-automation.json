@@ -1,0 +1,1248 @@
+{
+  "url": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+  "final_url": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:18:18Z",
+  "title": "Email, SMS and Marketing Automation",
+  "meta_description": "Turn customer interactions into sales with tailored email marketing automation. From holiday campaigns to compliance audits",
+  "canonical": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+  "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Email, SMS and Marketing Automation",
+    "og:description": "Turn customer interactions into sales with tailored email marketing automation. From holiday campaigns to compliance audits",
+    "og:url": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "8 minutes"
+  },
+  "other_meta": {
+    "article:modified_time": "2025-02-05T18:54:35+00:00",
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+          "url": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+          "name": "Email, SMS and Marketing Automation",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "datePublished": "2025-02-03T06:22:20+00:00",
+          "dateModified": "2025-02-05T18:54:35+00:00",
+          "description": "Turn customer interactions into sales with tailored email marketing automation. From holiday campaigns to compliance audits",
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/email-sms-and-marketing-automation/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://jacobgaehring.com/email-sms-and-marketing-automation/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/email-sms-and-marketing-automation/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Email, SMS and Marketing Automation"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does Klaviyo flow setup cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Packages start at $1,500 for 3 core flows (abandoned cart, welcome series, post-purchase). Pricing depends on complexity and SMS volume. View pricing tiers.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to set up a flow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Most flows go live in 7–10 days. Complex SMS/email hybrids may take 2 weeks due to compliance checks.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you fix underperforming flows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Yes! Our audits identify issues like poor segmentation or weak CTAs. One client’s cart recovery rate jumped from 8% to 22% after our redesign.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is SMS marketing legal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Absolutely, if compliant with TCPA rules. We ensure opt-in language, clear unsubscribe options, and avoid spam triggers.</p>\n"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a Klaviyo account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Yes, but we help you set it up! We’ll integrate your Shopify store, sync products, and configure tracking pixels.</p>\n"
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Email, SMS & Marketing Automation",
+      "id": ""
+    },
+    {
+      "level": 1,
+      "text": "Email, SMS & Marketing Automation",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "What Are Klaviyo Flows?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Here’s how they work:",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Results That Speak for Themselves",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "576% Increase in Sales",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "35% Increase in Online Conversion Rate",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "50% Growth in Customer Retention",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "220% Boost in Online Sales",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "300% Increase in DTC Sales",
+      "id": ""
+    },
+    {
+      "level": 5,
+      "text": "14% Growth in Email Lists",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Our Email Automation Services",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Klaviyo Flow Setup",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Automate personalized email and SMS sequences that respond to customer behavior.",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Compliance Audits",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Ensure your campaigns meet legal standards and build trust.",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Holiday & Seasonal Campaigns",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Maximize revenue during peak shopping periods with timed promotions.",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "A/B Testing & Optimization",
+      "id": ""
+    },
+    {
+      "level": 4,
+      "text": "Refine campaigns for maximum impact.",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Frequently Asked Questions About Email & SMS Automation",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "No Results Found",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "page-template-default",
+    "page",
+    "page-id-1397",
+    "page-parent",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "et_pb_gutters3",
+    "et_pb_pagebuilder_layout",
+    "et_no_sidebar",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "page-template-default"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/klaviyo-flow-setup/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+    ],
+    "external": [],
+    "media": []
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/klaviyo-flow-setup/",
+      "text": "Klaviyo Flow Setup",
+      "kind": "internal",
+      "placement": "article#post-1397"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow.jpg 1000w, https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow-980x571.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow-480x280.jpg 480w",
+      "alt": "",
+      "width": "1000",
+      "height": "583",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-1438"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow.jpg 1000w, https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow-980x571.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow-480x280.jpg 480w",
+      "alt": "",
+      "width": "1000",
+      "height": "583",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-1438"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/accelya-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/accelya-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/accelya-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-731 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/BLUSCARPA-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/BLUSCARPA-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/BLUSCARPA-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-732 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/CWA-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/CWA-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/CWA-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-733 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/MDBlogo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/MDBlogo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/MDBlogo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-734 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/TB-logo.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/TB-logo.png 559w, https://jacobgaehring.com/wp-content/uploads/2023/10/TB-logo-480x176.png 480w",
+      "alt": "",
+      "width": "559",
+      "height": "205",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-735 dipi-c-img"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow1.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow1.jpg 1000w, https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow1-980x733.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2025/02/klaviyo-flow1-480x359.jpg 480w",
+      "alt": "Klaviyo Setup Flow ",
+      "width": "1000",
+      "height": "748",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-1441"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/673d0db469639b87810f23bf_cropped_from_peyton_2-p-800.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/673d0db469639b87810f23bf_cropped_from_peyton_2-p-800.webp 800w, https://jacobgaehring.com/wp-content/uploads/2025/02/673d0db469639b87810f23bf_cropped_from_peyton_2-p-800-480x931.webp 480w",
+      "alt": "Klaviyo Setup Flow Email Example",
+      "width": "800",
+      "height": "1552",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-1442"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/LeadsRx-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-891"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/CleanFreak-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-890"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/TheCarWashApp-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-892"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-300x240.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-1024x819.jpg 1024w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-905"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-300x240.jpg 300w, https://jacobgaehring.com/wp-content/uploads/2023/10/tottalk-min-1024x819.jpg 1024w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-905"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min.jpg 2500w, https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min-1280x1024.jpg 1280w, https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min-980x784.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2023/10/uriartelega-min-480x384.jpg 480w",
+      "alt": "",
+      "width": "2500",
+      "height": "2000",
+      "caption": "",
+      "section": "article#post-1397",
+      "classes": "wp-image-907"
+    }
+  ],
+  "forms": [],
+  "buttons": [],
+  "iframes": [],
+  "videos": [],
+  "embeds": {
+    "youtube": false,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_0 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_0",
+              "et_pb_column_1_2 et_pb_column_1"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_1 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_2",
+              "et_pb_column_1_2 et_pb_column_3"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_1 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_2",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_4"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_7 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_3 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_2_5 et_pb_column_5",
+              "et_pb_column_3_5 et_pb_column_6"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_4 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_3_5 et_pb_column_7",
+              "et_pb_column_2_5 et_pb_column_8"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_5",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_9"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_6 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_10",
+              "et_pb_column_1_3 et_pb_column_11",
+              "et_pb_column_1_3 et_pb_column_12"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_7 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_13",
+              "et_pb_column_1_3 et_pb_column_14",
+              "et_pb_column_1_3 et_pb_column_15"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_8 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_8 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_3_5 et_pb_column_16",
+              "et_pb_column_2_5 et_pb_column_17 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_9 et_animated",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_18",
+              "et_pb_column_1_2 et_pb_column_19"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_10 et_animated",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_20",
+              "et_pb_column_1_2 et_pb_column_21"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_9 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_11 et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_2_3 et_pb_column_22",
+              "et_pb_column_1_3 et_pb_column_23 et_pb_column_empty"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_12",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_24"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_10 et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_13",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_25"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "dipi_blog_slider": 1,
+      "dipi_carousel": 1,
+      "dipi_carousel_child": 5,
+      "dipi_tile_scroll": 2,
+      "et_pb_button_module_wrapper": 5,
+      "et_pb_code": 1,
+      "et_pb_image": 10,
+      "et_pb_text": 31,
+      "et_pb_with_border": 1
+    },
+    "modules": [
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_tile_scroll",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_tile_scroll",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_carousel",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "dipi_carousel_child",
+        "id": "",
+        "custom": [
+          "swiper-slide"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_button_module_wrapper",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_with_border",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_blog_slider",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "block-yui_3_17_2_1_1684342817794_58438",
+      "cal",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_animate-css",
+      "dipi_blog_slider_public-js",
+      "dipi_carousel_public-js",
+      "dipi_faq_public-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "dipi_swiper-css",
+      "dipi_swiper-js",
+      "dipi_tile_scroll_public-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-dynamic-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "et-boc",
+      "et-builder-googlefonts-inline",
+      "et-core-common-js",
+      "et-core-unified-1397-cached-inline-styles",
+      "et-core-unified-tb-1450-1397-cached-inline-styles",
+      "et-core-unified-tb-1450-1397-cached-inline-styles-2",
+      "et-core-unified-tb-1450-deferred-1397-cached-inline-styles-2",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "exit-intent-js",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "logo",
+      "magnific-popup-css",
+      "magnific-popup-js",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "post-1397",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-theme-inline-css"
+    ],
+    "custom_classes_sample": [
+      "anim_direct_row",
+      "anim_start_left",
+      "body-02",
+      "box-shadow-overlay",
+      "calendly-inline-widget",
+      "clearfix",
+      "closed",
+      "container",
+      "current-menu-item",
+      "current_page_item",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-blog-slider-main",
+      "dipi-blog-slider-wrapper",
+      "dipi-button-wrapper",
+      "dipi-c-img",
+      "dipi-carousel-child-wrapper",
+      "dipi-carousel-image",
+      "dipi-carousel-main",
+      "dipi-carousel-wrapper",
+      "dipi-collapse-submenu-mobile",
+      "dipi-content-text",
+      "dipi-custom-archive-page",
+      "dipi-desc",
+      "dipi-faq-content",
+      "dipi-faq-entry",
+      "dipi-faq-icon-closed",
+      "dipi-faq-icon-open",
+      "dipi-faq-title",
+      "dipi-faq-toggles",
+      "dipi-faq-wrapper",
+      "dipi-fix-search-icon",
+      "dipi-image-wrap",
+      "dipi-mobile-menu-fullscreen",
+      "dipi-sbn0",
+      "dipi-sbp0",
+      "dipi-sp0",
+      "dipi-tile-scroll-content",
+      "dipi-tile-scroll-content-wrapper",
+      "dipi-tile-scroll-items",
+      "dipi-tile-scroll-overlay",
+      "entry",
+      "entry-content",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--footer",
+      "et-l--post",
+      "et-last-child",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "fe-block",
+      "fe-block-yui_3_17_2_1_1684342817794_58438",
+      "has-box-shadow-overlay",
+      "hentry",
+      "hero-text",
+      "hide_lightbox",
+      "hide_lightbox_phone",
+      "hide_lightbox_tablet",
+      "html-block",
+      "loading",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "not-found-title",
+      "preSlide",
+      "preloading",
+      "select_page",
+      "show_on_hover",
+      "slideIn",
+      "sqs-block",
+      "sqs-block-content",
+      "sqs-block-html",
+      "sqs-html-content",
+      "status-publish",
+      "sub-menu",
+      "swiper-arrow-button",
+      "swiper-button-next",
+      "swiper-button-prev",
+      "swiper-container",
+      "swiper-container-horizontal",
+      "swiper-pagination",
+      "swiper-slide",
+      "type-page",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/email-sms-and-marketing-automation.md",
+  "raw_html_file": "raw/html/email-sms-and-marketing-automation.html"
+}

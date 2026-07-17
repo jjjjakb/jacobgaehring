@@ -1,0 +1,36 @@
+{
+  "startUrls": [
+    {
+      "url": "https://jacobgaehring.com/"
+    },
+    {
+      "url": "https://jacobgaehring.com/sitemap_index.xml"
+    }
+  ],
+  "useSitemaps": true,
+  "crawlerType": "cheerio",
+  "maxCrawlDepth": 10,
+  "maxCrawlPages": 300,
+  "maxConcurrency": 5,
+  "includeUrlGlobs": [
+    "https://jacobgaehring.com/**"
+  ],
+  "excludeUrlGlobs": [
+    "https://jacobgaehring.com/wp-admin/**",
+    "https://jacobgaehring.com/wp-login.php**",
+    "**?replytocom=**",
+    "**/feed/**"
+  ],
+  "saveHtml": true,
+  "saveMarkdown": true,
+  "saveFiles": false,
+  "saveScreenshots": false,
+  "maxSessionRotations": 10,
+  "proxyConfiguration": {
+    "useApifyProxy": true
+  },
+  "removeElementsCssSelector": "script, noscript",
+  "keepUrlFragments": false,
+  "ignoreCanonicalUrl": false,
+  "respectRobotsTxtFile": true
+}

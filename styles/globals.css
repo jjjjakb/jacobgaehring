@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---- Local fonts (variable, latin subset, self-hosted for performance) ---- */
+@font-face {
+  font-family: "Archivo";
+  src: url("/fonts/archivo-var.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-var.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-archivo: "Archivo", system-ui, sans-serif;
+  --font-inter: "Inter", system-ui, sans-serif;
+
+  --carbon: #0a0a09;
+  --paper: #f2f0e9;
+  --graphite: #222220;
+  --mid: #a8a8a0;
+  --line: #393936;
+  --accent: #ff4d22;
+
+  --nav-h: 4.5rem;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--carbon);
+  color: var(--paper);
+  font-family: var(--font-inter);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--carbon);
+}
+
+/* ---- Typography helpers ---- */
+.font-display {
+  font-family: var(--font-archivo);
+  font-stretch: 108%;
+}
+.display-hero {
+  font-family: var(--font-archivo);
+  font-stretch: 112%;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+.display-1 {
+  font-family: var(--font-archivo);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+.label {
+  font-family: var(--font-inter);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* ---- Layout ---- */
+.container-site {
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* ---- Links & focus ---- */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-inter);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.9rem 1.4rem;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+.btn:hover {
+  background: var(--paper);
+  color: var(--carbon);
+  border-color: var(--paper);
+}
+.btn-solid {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--carbon);
+}
+.btn-solid:hover {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--carbon);
+}
+
+/* ---- Skip link ---- */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  background: var(--accent);
+  color: var(--carbon);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ---- Utility ---- */
+.crop-b {
+  overflow: hidden;
+}
+.rule {
+  height: 1px;
+  background: var(--line);
+  border: 0;
+}
+.text-balance {
+  text-wrap: balance;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ---- JG geometry (stroke letters used as framing devices) ---- */
+.jg-stroke {
+  -webkit-text-stroke: 1px var(--line);
+  color: transparent;
+  font-family: var(--font-archivo);
+  font-weight: 800;
+  line-height: 0.8;
+  user-select: none;
+}
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

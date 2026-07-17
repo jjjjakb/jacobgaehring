@@ -1,0 +1,140 @@
+nohup: ignoring input
+[  1] 200 https://jacobgaehring.com/author/jacob/
+[  2] 200 https://jacobgaehring.com/category/aeo/
+[  3] 200 https://jacobgaehring.com/category/ai/
+[  4] 200 https://jacobgaehring.com/category/ai-development/
+[  5] 200 https://jacobgaehring.com/category/ai-marketing/
+[  6] 200 https://jacobgaehring.com/category/ai-seo/
+[  7] 200 https://jacobgaehring.com/category/ecommerce/
+[  8] 200 https://jacobgaehring.com/category/local-seo/
+[  9] 200 https://jacobgaehring.com/category/seo/
+[ 10] 200 https://jacobgaehring.com/category/small-business/
+[ 11] 200 https://jacobgaehring.com/category/uncategorized/
+[ 12] 200 https://jacobgaehring.com/category/web-design/
+[ 13] 200 https://jacobgaehring.com/category/web-development/
+[ 14] 200 https://jacobgaehring.com/category/wordpress/
+[ 15] 200 https://jacobgaehring.com/dipi_faq_category/aeo/
+[ 16] 200 https://jacobgaehring.com/dipi_faq_category/ecommerce/
+[ 17] 200 https://jacobgaehring.com/dipi_faq_category/email-and-sms-marketing/
+[ 18] 200 https://jacobgaehring.com/dipi_faq_category/web-design/
+[ 19] 200 https://jacobgaehring.com/
+[ 20] 200 https://jacobgaehring.com/sample-page/
+[ 21] 200 https://jacobgaehring.com/lifestyle-photography/
+[ 22] 200 https://jacobgaehring.com/branding/
+[ 23] 200 https://jacobgaehring.com/photography/
+[ 24] 200 https://jacobgaehring.com/contact/
+[ 25] 200 https://jacobgaehring.com/home2/
+[ 26] 200 https://jacobgaehring.com/home-3/
+[ 27] 200 https://jacobgaehring.com/ecommerce-strategy-optimization/
+[ 28] 200 https://jacobgaehring.com/digital-marketing-services/ecommerce-services/woocommerce-development/
+[ 29] 200 https://jacobgaehring.com/digital-marketing-services/ecommerce-services/bigcommerce-development/
+[ 30] 200 https://jacobgaehring.com/digital-marketing-services/ecommerce-services/shopify-development/
+[ 31] 200 https://jacobgaehring.com/digital-marketing-services/
+[ 32] 200 https://jacobgaehring.com/digital-marketing-services/wordpress-web-design-portland/
+[ 33] 200 https://jacobgaehring.com/digital-marketing-services/portland-ecommerce-services/
+[ 34] 200 https://jacobgaehring.com/digital-marketing-services/ecommerce-services/
+[ 35] 200 https://jacobgaehring.com/digital-marketing-services/web-design/
+[ 36] 200 https://jacobgaehring.com/email-sms-and-marketing-automation/
+[ 37] 200 https://jacobgaehring.com/email-sms-and-marketing-automation/klaviyo-flow-setup/
+[ 38] 200 https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/
+[ 39] 200 https://jacobgaehring.com/blog/
+[ 40] 200 https://jacobgaehring.com/top-5-strategies-to-boost-your-websites-seo-performance-in-2024/
+[ 41] 200 https://jacobgaehring.com/boosting-your-seo-5-key-strategies-for-2024/
+[ 42] 200 https://jacobgaehring.com/assess-your-current-systems-a-comprehensive-guide-for-businesses/
+[ 43] 200 https://jacobgaehring.com/introducing-operator-openais-new-ai-assistant-boosting-your-productivity/
+[ 44] 200 https://jacobgaehring.com/e-commerce-platform-migration-comprehensive-guide/
+[ 45] 200 https://jacobgaehring.com/wix-to-squarespace-migration/
+[ 46] 200 https://jacobgaehring.com/integrating-pos-and-online-orders-a-complete-guide/
+[ 47] 200 https://jacobgaehring.com/ecommerce-seo-tips/
+[ 48] 200 https://jacobgaehring.com/the-future-of-e-commerce-emerging-trends-for-2025-and-beyond/
+[ 49] 429 https://jacobgaehring.com/the-rise-of-social-commerce/
+[ 50] 429 https://jacobgaehring.com/magento-to-woocommerce-migration/
+[ 51] 200 https://jacobgaehring.com/the-ultimate-guide-to-migrating-gift-cards/
+[ 52] 429 https://jacobgaehring.com/how-to-migrate-and-manage-bundles-a-comprehensive-guide/
+[ 53] 429 https://jacobgaehring.com/shopify-seo-best-practices-for-your-store/
+[ 54] 429 https://jacobgaehring.com/social-commerce-revolution/
+[ 55] 200 https://jacobgaehring.com/mastering-landing-page-development-a-comprehensive-guide-to-high-converting-pages/
+[ 56] 429 https://jacobgaehring.com/top-web-design-trends-for-2025/
+[ 57] 429 https://jacobgaehring.com/navigating-tariff-challenges-in-retail/
+[ 58] 200 https://jacobgaehring.com/ai-pricing-a-new-era-for-retail/
+[ 59] 200 https://jacobgaehring.com/ai-driven-pricing-a-new-era-in-retail/
+[ 60] 429 https://jacobgaehring.com/ais-role-in-retail-pricing-a-new-era/
+[ 61] 429 https://jacobgaehring.com/ais-role-in-retail-real-time-pricing-and-personalization/
+[ 62] 200 https://jacobgaehring.com/ais-role-in-shaping-retail-experiences/
+[ 63] 429 https://jacobgaehring.com/ai-in-retail-enhancing-customer-experiences/
+[ 64] 200 https://jacobgaehring.com/exploring-e-commerce-trends-for-2025-innovations-shaping-the-future-of-online-shopping/
+[ 65] 429 https://jacobgaehring.com/the-ultimate-guide-to-optimizing-product-pages-for-better-conversions/
+[ 66] 200 https://jacobgaehring.com/ai-enhances-retail-experience-with-smart-solutions/
+[ 67] 429 https://jacobgaehring.com/ais-role-in-retail-a-new-era-of-customer-engagement/
+[ 68] 429 https://jacobgaehring.com/aeo-for-ecommerce-how-online-stores-can-win-in-ai-driven-search/
+[ 69] 429 https://jacobgaehring.com/ai-search-optimization-the-new-frontier-of-organic-visibility/
+[ 70] 429 https://jacobgaehring.com/how-to-get-your-website-cited-by-chatgpt-and-other-ai-tools/
+[ 71] 200 https://jacobgaehring.com/how-to-optimize-faq-pages-for-ai-search-and-aeo/
+[ 72] 200 https://jacobgaehring.com/aeo-startups-redefine-ai-marketing-strategies/
+[ 73] 429 https://jacobgaehring.com/ai-chatbots-transform-online-retail-experience/
+[ 74] 429 https://jacobgaehring.com/ai-boosts-walkability-and-retail-efficiency/
+[ 75] 429 https://jacobgaehring.com/ai-tools-transform-design-and-hr-landscapes/
+[ 76] 200 https://jacobgaehring.com/ais-impact-on-retail-a-new-era-of-customer-loyalty/
+[ 77] 429 https://jacobgaehring.com/ai-boosts-retail-sales-by-25-with-personalized-offers/
+[ 78] 200 https://jacobgaehring.com/ai-boosts-retail-sales-by-25-with-personalized-offers-2/
+[ 79] 429 https://jacobgaehring.com/wordpress-web-design-in-portland-a-locals-guide/
+[ 80] 200 https://jacobgaehring.com/ai-max-redefines-marketing-strategies-amid-traffic-declines/
+[ 81] 429 https://jacobgaehring.com/ai-max-boosts-ad-precision-amid-traffic-shifts/
+[ 82] 200 https://jacobgaehring.com/agentic-ai-cuts-ad-sales-time-by-30/
+[ 83] 200 https://jacobgaehring.com/the-value-of-local-seo-for-portland-companies/
+[ 84] 200 https://jacobgaehring.com/ai-boosts-ad-conversions-by-65-across-industries/
+[ 85] 200 https://jacobgaehring.com/ai-max-for-search-unveils-hidden-high-intent-queries/
+[ 86] 200 https://jacobgaehring.com/amazons-ai-tools-redefine-ad-targeting-precision/
+[ 87] 200 https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/
+[ 88] 200 https://jacobgaehring.com/project/
+[ 89] 200 https://jacobgaehring.com/project/the-stoop/
+[ 90] 200 https://jacobgaehring.com/project/stch-media-group/
+[ 91] 200 https://jacobgaehring.com/project/limone/
+[ 92] 200 https://jacobgaehring.com/project/blu-scarpa/
+[ 93] 429 https://jacobgaehring.com/project/hues/
+[ 94] 200 https://jacobgaehring.com/project/justin-jesso-merch/
+[ 95] 200 https://jacobgaehring.com/project/palm-tree-crew-coachella-bandanas/
+[ 96] 200 https://jacobgaehring.com/project/joshua-wade-lifestyle/
+[ 97] 429 https://jacobgaehring.com/project/gab-product-photography/
+[ 98] 200 https://jacobgaehring.com/project/kts-method/
+[ 99] 200 https://jacobgaehring.com/project/del-toro-x-moda-operandi/
+[100] 200 https://jacobgaehring.com/project/web-design/
+[101] 429 https://jacobgaehring.com/project/blu-scarpa-branding/
+[102] 200 https://jacobgaehring.com/project/justin-jesso-tour-merch/
+[103] 429 https://jacobgaehring.com/project/photography/
+[104] 200 https://jacobgaehring.com/project/video-production/
+[105] 200 https://jacobgaehring.com/project/product-design/
+[106] 200 https://jacobgaehring.com/project/logos/
+[107] 200 https://jacobgaehring.com/project/palm-tree-crew-coachella/
+[108] 200 https://jacobgaehring.com/project_category/branding/
+[109] 200 https://jacobgaehring.com/project_category/lifestyle-photography/
+[110] 200 https://jacobgaehring.com/project_category/logo-design/
+[111] 200 https://jacobgaehring.com/project_category/product-development/
+[112] 429 https://jacobgaehring.com/project_category/product-photography/
+[113] 200 https://jacobgaehring.com/2024/08/
+[114] 200 https://jacobgaehring.com/2025/01/
+[115] 200 https://jacobgaehring.com/2025/02/
+[116] 200 https://jacobgaehring.com/2025/05/
+[117] 200 https://jacobgaehring.com/2025/09/
+[118] 429 https://jacobgaehring.com/author/jacob/page/2/
+[119] 200 https://jacobgaehring.com/comments/feed/
+[120] 200 https://jacobgaehring.com/feed/
+[121] 429 https://jacobgaehring.com/project/product-design
+[122] 200 https://jacobgaehring.com/category/aeo/page/2/
+[123] 429 https://jacobgaehring.com/category/ai/page/2/
+[124] 429 https://jacobgaehring.com/category/ecommerce/page/2/
+[125] 429 https://jacobgaehring.com/category/uncategorized/page/2/
+[126] 404 https://jacobgaehring.com/cdn-cgi/l/email-protection
+[127] 200 https://jacobgaehring.com/klaviyo-flow-setup/ -> https://jacobgaehring.com/email-sms-and-marketing-automation/klaviyo-flow-setup/
+[128] 429 https://jacobgaehring.com/blog/page/2/?et_blog=
+[129] 404 https://jacobgaehring.com/et_body_layout/theme-builder-layout/
+[130] 429 https://jacobgaehring.com/blog/oregon-heritage-flour
+[131] 200 https://jacobgaehring.com/project/page/2/
+[132] 200 https://jacobgaehring.com/project_category/logo-design/page/2/
+[133] 429 https://jacobgaehring.com/2025/01/page/2/
+[134] 200 https://jacobgaehring.com/2025/02/page/2/
+[135] 429 https://jacobgaehring.com/2025/05/page/2/
+[136] 429 https://jacobgaehring.com/project/page/3/
+[137] 200 https://jacobgaehring.com/2025/02/page/3/
+[138] 200 https://jacobgaehring.com/2025/02/page/4/
+DONE. fetched=138 discovered=138

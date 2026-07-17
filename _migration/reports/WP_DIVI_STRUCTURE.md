@@ -1,0 +1,195 @@
+# WordPress / Divi Structure — migration reference
+
+_Recorded for migration only. The new site must NOT inherit Divi's layout patterns._
+
+## Theme & builder
+
+- Theme: **Divi** (namespace `divi/v1` exposed via REST)
+- Builder: Divi Builder (`.et_pb_section` present on most pages)
+- Page-builder plugin modules from **Divi Pixel** (`dipi_*`) used heavily
+- SEO: **Yoast SEO** (sitemap_index, yoast_head_json, yoast/v1 routes)
+
+## Custom post types & taxonomies
+
+- `project` (portfolio CPT) — 19 items
+- `project_category`, `project_tag` — portfolio taxonomies
+- `dipi_faq_category` — Divi Pixel FAQ taxonomy (plugin artifact)
+- `dipi_cpt_category`, `dipi_media_category` — Divi Pixel taxonomies
+- Standard `category` (19 terms), `post_tag` (0 used)
+
+## Most-used Divi modules (across all pages)
+
+- `et_pb_text` — 669
+- `et_pb_image` — 297
+- `dipi_reading_progress_bar` — 192
+- `et_pb_post_title` — 192
+- `et_pb_code` — 163
+- `dipi_tile_scroll` — 114
+- `et_pb_button_module_wrapper` — 80
+- `dipi_blog_slider` — 55
+- `dipi_carousel_child` — 50
+- `et_pb_post_content` — 48
+- `dipi_tilt_image` — 24
+- `et_pb_with_border` — 16
+- `dipi_carousel` — 10
+- `dipi_scroll_image` — 8
+- `et_pb_number_counter` — 8
+- `et_pb_blurb` — 6
+- `et_pb_video` — 6
+- `dipi_button_grid_child` — 4
+- `et_pb_contact_form_0` — 3
+- `et_pb_divider_0` — 2
+
+## Per-page builder usage
+
+- `/2024/08/` — 1 sections · code×1, text×1
+- `/2025/01/` — 1 sections · code×1, text×1
+- `/2025/01/page/2/` — 1 sections · code×1, text×1
+- `/2025/01/page/3/` — 1 sections · code×1, text×1
+- `/2025/02/` — 1 sections · code×1, text×1
+- `/2025/02/page/2/` — 1 sections · code×1, text×1
+- `/2025/02/page/3/` — 1 sections · code×1, text×1
+- `/2025/02/page/4/` — 1 sections · code×1, text×1
+- `/2025/05/` — 1 sections · code×1, text×1
+- `/2025/05/page/2/` — 1 sections · code×1, text×1
+- `/2025/05/page/3/` — 1 sections · code×1, text×1
+- `/2025/09/` — 1 sections · code×1, text×1
+- `/aeo-for-ecommerce-how-online-stores-can-win-in-ai-driven-search/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/aeo-startups-redefine-ai-marketing-strategies/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/agentic-ai-cuts-ad-sales-time-by-30/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-boosts-ad-conversions-by-65-across-industries/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-boosts-retail-sales-by-25-with-personalized-offers-2/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-boosts-retail-sales-by-25-with-personalized-offers/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-boosts-walkability-and-retail-efficiency/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-chatbots-transform-online-retail-experience/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-driven-pricing-a-new-era-in-retail/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-enhances-retail-experience-with-smart-solutions/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-in-retail-enhancing-customer-experiences/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-max-boosts-ad-precision-amid-traffic-shifts/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-max-for-search-unveils-hidden-high-intent-queries/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-max-redefines-marketing-strategies-amid-traffic-declines/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-pricing-a-new-era-for-retail/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-search-optimization-the-new-frontier-of-organic-visibility/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ai-tools-transform-design-and-hr-landscapes/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ais-impact-on-retail-a-new-era-of-customer-loyalty/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ais-role-in-retail-a-new-era-of-customer-engagement/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ais-role-in-retail-pricing-a-new-era/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ais-role-in-retail-real-time-pricing-and-personalization/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ais-role-in-shaping-retail-experiences/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/amazons-ai-tools-redefine-ad-targeting-precision/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/assess-your-current-systems-a-comprehensive-guide-for-businesses/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/author/jacob/` — 1 sections · code×1, text×1
+- `/author/jacob/page/10/` — 1 sections · code×1, text×1
+- `/author/jacob/page/2/` — 1 sections · code×1, text×1
+- `/author/jacob/page/3/` — 1 sections · code×1, text×1
+- `/author/jacob/page/4/` — 1 sections · code×1, text×1
+- `/author/jacob/page/5/` — 1 sections · code×1, text×1
+- `/author/jacob/page/6/` — 1 sections · code×1, text×1
+- `/author/jacob/page/7/` — 1 sections · code×1, text×1
+- `/author/jacob/page/8/` — 1 sections · code×1, text×1
+- `/author/jacob/page/9/` — 1 sections · code×1, text×1
+- `/blog/` — 2 sections · code×1, text×1, with_border×1
+- `/blog/` — 2 sections · code×1, text×1, with_border×1
+- `/blog/page/2/` — 2 sections · code×1, text×1, with_border×1
+- `/blog/page/2/` — 2 sections · code×1, text×1, with_border×1
+- `/blog/page/3/` — 2 sections · code×1, text×1, with_border×1
+- `/blog/page/3/` — 2 sections · code×1, text×1, with_border×1
+- `/blog/page/4/` — 2 sections · code×1, text×1, with_border×1
+- `/blog/page/5/` — 2 sections · code×1, text×1, with_border×1
+- `/boosting-your-seo-5-key-strategies-for-2024/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/branding/` — 8 sections · code×2, image×2, text×13
+- `/category/aeo/` — 1 sections · code×1, text×1
+- `/category/aeo/page/2/` — 1 sections · code×1, text×1
+- `/category/ai-development/` — 1 sections · code×1, text×1
+- `/category/ai-marketing/` — 1 sections · code×1, text×1
+- `/category/ai-seo/` — 1 sections · code×1, text×1
+- `/category/ai/` — 1 sections · code×1, text×1
+- `/category/ai/page/2/` — 1 sections · code×1, text×1
+- `/category/ecommerce/` — 1 sections · code×1, text×1
+- `/category/ecommerce/page/2/` — 1 sections · code×1, text×1
+- `/category/ecommerce/page/3/` — 1 sections · code×1, text×1
+- `/category/local-seo/` — 1 sections · code×1, text×1
+- `/category/seo/` — 1 sections · code×1, text×1
+- `/category/small-business/` — 1 sections · code×1, text×1
+- `/category/uncategorized/` — 1 sections · code×1, text×1
+- `/category/uncategorized/page/2/` — 1 sections · code×1, text×1
+- `/category/uncategorized/page/3/` — 1 sections · code×1, text×1
+- `/category/web-design/` — 1 sections · code×1, text×1
+- `/category/web-development/` — 1 sections · code×1, text×1
+- `/category/wordpress/` — 1 sections · code×1, text×1
+- `/chatgpt-instant-checkout-merchant-guide/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/contact/` — 5 sections · code×1, contact_form_0×1, divider_0×1, text×4
+- `/digital-marketing-services/` — 4 sections · code×2, cta_0×1, cta_1×1, cta_2×1, cta_3×1, divider_0×1, image×4, text×7
+- `/digital-marketing-services/ecommerce-services/` — 7 sections · dipi:blog_slider×1, dipi:carousel×1, dipi:carousel_child×5, dipi:scroll_image×2, dipi:tile_scroll×2, button_module_wrapper×5, code×1, image×7, text×26, with_border×1
+- `/digital-marketing-services/ecommerce-services/bigcommerce-development/` — 1 sections · code×1, text×1
+- `/digital-marketing-services/ecommerce-services/shopify-development/` — 1 sections · code×1, text×1
+- `/digital-marketing-services/ecommerce-services/woocommerce-development/` — 1 sections · code×1, text×1
+- `/digital-marketing-services/portland-ecommerce-services/` — 13 sections · dipi:carousel×1, dipi:carousel_child×5, dipi:scroll_image×2, dipi:tile_scroll×2, dipi:tilt_image×6, button_module_wrapper×15, code×2, image×7, text×47, with_border×1
+- `/digital-marketing-services/web-design/` — 6 sections · dipi:blog_slider×1, dipi:carousel×1, dipi:carousel_child×5, dipi:scroll_image×1, dipi:tile_scroll×2, button_module_wrapper×3, code×1, image×7, text×16
+- `/digital-marketing-services/wordpress-web-design-portland/` — 13 sections · dipi:carousel×1, dipi:carousel_child×5, dipi:scroll_image×2, dipi:tile_scroll×2, dipi:tilt_image×6, button_module_wrapper×13, code×2, image×7, text×39, with_border×1
+- `/dipi_faq_category/aeo/` — 1 sections · code×1, text×1
+- `/dipi_faq_category/ecommerce/` — 1 sections · code×1, text×1
+- `/dipi_faq_category/email-and-sms-marketing/` — 1 sections · code×1, text×1
+- `/dipi_faq_category/web-design/` — 1 sections · code×1, text×1
+- `/e-commerce-platform-migration-comprehensive-guide/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ecommerce-seo-tips/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/ecommerce-strategy-optimization/` — 12 sections · dipi:carousel×1, dipi:carousel_child×5, dipi:scroll_image×1, dipi:tile_scroll×2, dipi:tilt_image×6, button_module_wrapper×13, code×2, image×7, text×43
+- `/email-sms-and-marketing-automation/` — 7 sections · dipi:blog_slider×1, dipi:carousel×1, dipi:carousel_child×5, dipi:tile_scroll×2, button_module_wrapper×5, code×1, image×10, text×31, with_border×1
+- `/email-sms-and-marketing-automation/klaviyo-flow-setup/` — 7 sections · dipi:blog_slider×1, dipi:carousel×1, dipi:carousel_child×5, dipi:tile_scroll×2, button_module_wrapper×5, code×1, image×10, text×31, with_border×1
+- `/exploring-e-commerce-trends-for-2025-innovations-shaping-the-future-of-online-shopping/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/home-3/` — 6 sections · code×2, cta_0×1, cta_1×1, cta_2×1, cta_3×1, image×5, text×7
+- `/` — 11 sections · dipi:blog_slider×1, dipi:button_grid×2, dipi:button_grid_child×4, dipi:carousel×1, dipi:carousel_child×5, dipi:tilt_image×6, button_module_wrapper×11, code×1, image×3, text×26
+- `/home2/` — 1 sections · code×1, text×1
+- `/how-to-get-your-website-cited-by-chatgpt-and-other-ai-tools/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/how-to-migrate-and-manage-bundles-a-comprehensive-guide/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/how-to-optimize-faq-pages-for-ai-search-and-aeo/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/integrating-pos-and-online-orders-a-complete-guide/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/introducing-operator-openais-new-ai-assistant-boosting-your-productivity/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/klaviyo-flow-setup/` — 7 sections · dipi:blog_slider×1, dipi:carousel×1, dipi:carousel_child×5, dipi:tile_scroll×2, button_module_wrapper×5, code×1, image×10, text×31, with_border×1
+- `/lifestyle-photography/` — 14 sections · blurb×3, code×1, contact_form_0×1, counters×1, image×11, number_counter×4, text×27, video×1
+- `/magento-to-woocommerce-migration/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/mastering-landing-page-development-a-comprehensive-guide-to-high-converting-pages/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/navigating-tariff-challenges-in-retail/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/photography/` — 7 sections · code×4, text×5
+- `/project/` — 1 sections · code×1, text×1
+- `/project/blu-scarpa-branding/` — 5 sections · code×2, image×12, text×8
+- `/project/blu-scarpa/` — 1 sections · code×1, text×1
+- `/project/del-toro-x-moda-operandi/` — 1 sections · code×1, text×1
+- `/project/gab-product-photography/` — 14 sections · blurb×3, code×1, contact_form_0×1, counters×1, image×11, number_counter×4, text×27, video×1
+- `/project/hues/` — 1 sections · code×1, text×1
+- `/project/joshua-wade-lifestyle/` — 1 sections · code×1, text×1
+- `/project/justin-jesso-merch/` — 1 sections · code×1, text×1
+- `/project/justin-jesso-tour-merch/` — 6 sections · code×2, image×9, text×9
+- `/project/kts-method/` — 1 sections · code×1, text×1
+- `/project/limone/` — 1 sections · code×1, text×1
+- `/project/logos/` — 5 sections · code×1, image×12, text×12
+- `/project/page/2/` — 1 sections · code×1, text×1
+- `/project/page/3/` — 1 sections · code×1, text×1
+- `/project/page/4/` — 1 sections · code×1, text×1
+- `/project/palm-tree-crew-coachella-bandanas/` — 1 sections · code×1, text×1
+- `/project/palm-tree-crew-coachella/` — 3 sections · code×1, image×3, text×6
+- `/project/photography/` — 4 sections · code×1, image×18, text×10
+- `/project/product-design/` — 6 sections · code×1, image×12, text×14
+- `/project/stch-media-group/` — 1 sections · code×1, text×1
+- `/project/the-stoop/` — 1 sections · code×1, text×1
+- `/project/video-production/` — 3 sections · code×1, text×2, video×4
+- `/project/web-design/` — 4 sections · code×2, image×6, text×3
+- `/project_category/branding/` — 1 sections · code×1, text×1
+- `/project_category/lifestyle-photography/` — 1 sections · code×1, text×1
+- `/project_category/logo-design/` — 1 sections · code×1, text×1
+- `/project_category/logo-design/page/2/` — 1 sections · code×1, text×1
+- `/project_category/product-development/` — 1 sections · code×1, text×1
+- `/project_category/product-photography/` — 1 sections · code×1, text×1
+- `/sample-page/` — 1 sections · code×1, text×1
+- `/shopify-seo-best-practices-for-your-store/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/social-commerce-revolution/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/the-future-of-e-commerce-emerging-trends-for-2025-and-beyond/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/the-rise-of-social-commerce/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/the-ultimate-guide-to-migrating-gift-cards/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/the-ultimate-guide-to-optimizing-product-pages-for-better-conversions/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/the-value-of-local-seo-for-portland-companies/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/top-5-strategies-to-boost-your-websites-seo-performance-in-2024/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/top-web-design-trends-for-2025/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/what-is-answer-engine-optimization-aeo/` — 7 sections · dipi:blog_slider×1, dipi:carousel×1, dipi:carousel_child×5, dipi:tile_scroll×2, button_module_wrapper×5, code×1, image×10, text×33, with_border×1
+- `/wix-to-squarespace-migration/` — 4 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×2, post_content×1, post_title×4, text×2
+- `/wordpress-web-design-in-portland-a-locals-guide/` — 5 sections · dipi:blog_slider×1, dipi:reading_progress_bar×4, dipi:tile_scroll×2, code×1, image×20, post_content×1, post_title×4, text×20, with_border×1

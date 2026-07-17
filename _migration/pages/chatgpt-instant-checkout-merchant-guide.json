@@ -1,0 +1,1399 @@
+{
+  "url": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+  "final_url": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+  "status": 200,
+  "redirect_chain": [],
+  "content_type": "text/html; charset=UTF-8",
+  "fetched_at": "2026-07-17T22:19:36Z",
+  "title": "ChatGPT Instant Checkout: What Merchants Need to Know - Digital Marketing and E-Commerce Expert",
+  "meta_description": "OpenAI’s Instant Checkout, lets customers buy directly in ChatGPT while you keep control as merchant of record. See how it works.",
+  "canonical": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+  "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "open_graph": {
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "ChatGPT Instant Checkout: What Merchants Need to Know - Digital Marketing and E-Commerce Expert",
+    "og:description": "OpenAI’s Instant Checkout, lets customers buy directly in ChatGPT while you keep control as merchant of record. See how it works.",
+    "og:url": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+    "og:site_name": "Digital Marketing and E-Commerce Expert",
+    "og:image": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know-1024x683.png",
+    "og:image:width": "1024",
+    "og:image:height": "683",
+    "og:image:type": "image/png"
+  },
+  "twitter": {
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Written by",
+    "twitter:data1": "Jacob",
+    "twitter:label2": "Est. reading time",
+    "twitter:data2": "4 minutes"
+  },
+  "other_meta": {
+    "article:published_time": "2025-09-30T14:48:38+00:00",
+    "article:modified_time": "2025-09-30T14:57:57+00:00",
+    "author": "Jacob",
+    "msapplication-TileImage": "https://jacobgaehring.com/wp-content/uploads/2023/10/cropped-letter-j-270x270.png"
+  },
+  "json_ld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/#article",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/"
+          },
+          "author": {
+            "name": "Jacob",
+            "@id": "https://jacobgaehring.com/#/schema/person/2fd5337e25da5d17eb21af6823a6fbf9"
+          },
+          "headline": "ChatGPT Instant Checkout: What Merchants Need to Know",
+          "datePublished": "2025-09-30T14:48:38+00:00",
+          "dateModified": "2025-09-30T14:57:57+00:00",
+          "mainEntityOfPage": {
+            "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/"
+          },
+          "wordCount": 850,
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/#primaryimage"
+          },
+          "thumbnailUrl": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png",
+          "articleSection": [
+            "AI",
+            "eCommerce"
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+          "url": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/",
+          "name": "ChatGPT Instant Checkout: What Merchants Need to Know - Digital Marketing and E-Commerce Expert",
+          "isPartOf": {
+            "@id": "https://jacobgaehring.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/#primaryimage"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/#primaryimage"
+          },
+          "thumbnailUrl": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png",
+          "datePublished": "2025-09-30T14:48:38+00:00",
+          "dateModified": "2025-09-30T14:57:57+00:00",
+          "description": "OpenAI’s Instant Checkout, lets customers buy directly in ChatGPT while you keep control as merchant of record. See how it works.",
+          "breadcrumb": {
+            "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/#primaryimage",
+          "url": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png",
+          "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://jacobgaehring.com/chatgpt-instant-checkout-merchant-guide/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://jacobgaehring.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://jacobgaehring.com/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "ChatGPT Instant Checkout: What Merchants Need to Know"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jacobgaehring.com/#website",
+          "url": "https://jacobgaehring.com/",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "description": "Jacob",
+          "publisher": {
+            "@id": "https://jacobgaehring.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://jacobgaehring.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://jacobgaehring.com/#organization",
+          "name": "Digital Marketing and E-Commerce Expert",
+          "url": "https://jacobgaehring.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/",
+            "url": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "contentUrl": "https://jacobgaehring.com/wp-content/uploads/2023/10/letter-j-1.png",
+            "width": 512,
+            "height": 512,
+            "caption": "Digital Marketing and E-Commerce Expert"
+          },
+          "image": {
+            "@id": "https://jacobgaehring.com/#/schema/logo/image/"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://jacobgaehring.com/#/schema/person/2fd5337e25da5d17eb21af6823a6fbf9",
+          "name": "Jacob",
+          "image": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://jacobgaehring.com/#/schema/person/image/",
+            "url": "https://secure.gravatar.com/avatar/9e5e2ca5f551220fb46f41355ae9103c?s=96&d=mm&r=g",
+            "contentUrl": "https://secure.gravatar.com/avatar/9e5e2ca5f551220fb46f41355ae9103c?s=96&d=mm&r=g",
+            "caption": "Jacob"
+          },
+          "url": "https://jacobgaehring.com/author/jacob/"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a ranking boost for Instant Checkout products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Product ranking in ChatGPT shopping search is relevance-only. Instant Checkout doesn’t get a ranking boost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does it cost to be listed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Discovery is free. OpenAI charges a small fee only when a purchase is made; fees are refunded if the order is returned."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who holds the customer relationship?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do. You’re the merchant of record with control over orders, payments, fulfillment, and support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which payment options are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Credit cards, Apple Pay, Google Pay, and Link by Stripe; Plus/Pro users can have details prefilled (editable) for faster checkout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Instant Checkout available today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As of September 30, 2025, it’s live in the US for US merchants; expansion is planned for next year."
+          }
+        }
+      ]
+    }
+  ],
+  "microdata_types": [],
+  "headings": [
+    {
+      "level": 1,
+      "text": "ChatGPT Instant Checkout: What Merchants Need to Know",
+      "id": ""
+    },
+    {
+      "level": 1,
+      "text": "ChatGPT Instant Checkout: What Merchants Need to Know",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "How Instant Checkout works (end-to-end)",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "1) Shoppers search naturally",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "2) Compare options in one place",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "3) Purchase inside ChatGPT",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "4) Payments & speed",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "5) Post-purchase & tracking",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Discovery, fees, and fairness",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Implementation paths for merchants & dev teams",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "A) Quick path (Shopify / Etsy)",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "B) ACP integration (flexible / enterprise)",
+      "id": ""
+    },
+    {
+      "level": 3,
+      "text": "Product feed",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Availability & rollout",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Practical checklist to get started",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Why this matters for ecommerce teams",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "FAQ",
+      "id": "faq-heading"
+    },
+    {
+      "level": 2,
+      "text": "AI Max Redefines Marketing Strategies Amid Traffic Declines",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AEO Startups Redefine AI Marketing Strategies",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Chatbots Transform Online Retail Experience",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Boosts Walkability and Retail Efficiency",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Tools Transform Design and HR Landscapes",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI Boosts Retail Sales by 25% with Personalized Offers",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "AI’s Impact on Retail: A New Era of Customer Loyalty",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Social Commerce Revolution: How Instagram and TikTok are Redefining Online Shopping",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Shopify SEO Best Practices for Your Store",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "The Rise of Social Commerce: Transforming E-commerce Strategies",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Have a project?",
+      "id": ""
+    },
+    {
+      "level": 2,
+      "text": "Let's talk",
+      "id": ""
+    }
+  ],
+  "generator": "Divi v.4.22.2",
+  "body_classes": [
+    "post-template-default",
+    "single",
+    "single-post",
+    "postid-2010",
+    "single-format-standard",
+    "dipi-custom-archive-page",
+    "dipi-archive-",
+    "dipi-fix-search-icon",
+    "dipi-mobile-menu-fullscreen",
+    "dipi-collapse-submenu-mobile",
+    "dipi-anim-preload",
+    "et-tb-has-template",
+    "et-tb-has-body",
+    "et-tb-has-footer",
+    "et_button_custom_icon",
+    "et_pb_button_helper_class",
+    "et_fixed_nav",
+    "et_show_nav",
+    "et_pb_show_title",
+    "et_hide_fixed_logo",
+    "et_primary_nav_dropdown_animation_fade",
+    "et_secondary_nav_dropdown_animation_fade",
+    "et_header_style_left",
+    "et_pb_svg_logo",
+    "et_cover_background",
+    "et_pb_gutter",
+    "osx",
+    "et_pb_gutters3",
+    "et_divi_theme",
+    "et-db"
+  ],
+  "template_hints": [
+    "single",
+    "single-post",
+    "single-format-standard"
+  ],
+  "links": {
+    "internal": [
+      "https://jacobgaehring.com/",
+      "https://jacobgaehring.com/aeo-startups-redefine-ai-marketing-strategies/",
+      "https://jacobgaehring.com/ai-boosts-retail-sales-by-25-with-personalized-offers/",
+      "https://jacobgaehring.com/ai-boosts-walkability-and-retail-efficiency/",
+      "https://jacobgaehring.com/ai-chatbots-transform-online-retail-experience/",
+      "https://jacobgaehring.com/ai-max-redefines-marketing-strategies-amid-traffic-declines/",
+      "https://jacobgaehring.com/ai-tools-transform-design-and-hr-landscapes/",
+      "https://jacobgaehring.com/ais-impact-on-retail-a-new-era-of-customer-loyalty/",
+      "https://jacobgaehring.com/blog/",
+      "https://jacobgaehring.com/category/aeo/",
+      "https://jacobgaehring.com/category/ai-development/",
+      "https://jacobgaehring.com/category/ai-marketing/",
+      "https://jacobgaehring.com/category/ai-seo/",
+      "https://jacobgaehring.com/category/ai/",
+      "https://jacobgaehring.com/category/ecommerce/",
+      "https://jacobgaehring.com/category/seo/",
+      "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "https://jacobgaehring.com/project/logos/",
+      "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "https://jacobgaehring.com/project/photography/",
+      "https://jacobgaehring.com/project/product-design",
+      "https://jacobgaehring.com/project/video-production/",
+      "https://jacobgaehring.com/shopify-seo-best-practices-for-your-store/",
+      "https://jacobgaehring.com/social-commerce-revolution/",
+      "https://jacobgaehring.com/the-rise-of-social-commerce/",
+      "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/"
+    ],
+    "external": [
+      "https://chatgpt.com/merchants/"
+    ],
+    "media": []
+  },
+  "link_details": [
+    {
+      "href": "https://jacobgaehring.com/",
+      "text": "",
+      "kind": "internal",
+      "placement": "header#main-header"
+    },
+    {
+      "href": "https://jacobgaehring.com/what-is-answer-engine-optimization-aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/ecommerce-services/",
+      "text": "Ecommerce",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/digital-marketing-services/web-design/",
+      "text": "Web Design",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/email-sms-and-marketing-automation/",
+      "text": "Email & SMS Automation",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/logos/",
+      "text": "LOGOS",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/product-design",
+      "text": "PRODUCT DESIGN",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/photography/",
+      "text": "PHOTOGRAPHY",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/video-production/",
+      "text": "VIDEO PRODUCTION",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/blu-scarpa-branding/",
+      "text": "BLU SCARPA BRANDING",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/justin-jesso-tour-merch/",
+      "text": "JUSTIN JESSO TOUR MERCH",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/project/palm-tree-crew-coachella/",
+      "text": "PALM TREE COACHELLA",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/blog/",
+      "text": "Blog",
+      "kind": "internal",
+      "placement": "nav#top-menu-nav"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://chatgpt.com/merchants/",
+      "text": "",
+      "kind": "external",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-max-redefines-marketing-strategies-amid-traffic-declines/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-seo/",
+      "text": "AI SEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-max-redefines-marketing-strategies-amid-traffic-declines/",
+      "text": "AI Max Redefines Marketing Strategies Amid Traffic Declines",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/aeo-startups-redefine-ai-marketing-strategies/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-development/",
+      "text": "AI Development",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-seo/",
+      "text": "AI SEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/aeo-startups-redefine-ai-marketing-strategies/",
+      "text": "AEO Startups Redefine AI Marketing Strategies",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-chatbots-transform-online-retail-experience/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-development/",
+      "text": "AI Development",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-seo/",
+      "text": "AI SEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-chatbots-transform-online-retail-experience/",
+      "text": "AI Chatbots Transform Online Retail Experience",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-boosts-walkability-and-retail-efficiency/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/aeo/",
+      "text": "AEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-development/",
+      "text": "AI Development",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai-marketing/",
+      "text": "AI Marketing",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-boosts-walkability-and-retail-efficiency/",
+      "text": "AI Boosts Walkability and Retail Efficiency",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-tools-transform-design-and-hr-landscapes/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-tools-transform-design-and-hr-landscapes/",
+      "text": "AI Tools Transform Design and HR Landscapes",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-boosts-retail-sales-by-25-with-personalized-offers/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ai-boosts-retail-sales-by-25-with-personalized-offers/",
+      "text": "AI Boosts Retail Sales by 25% with Personalized Offers",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ais-impact-on-retail-a-new-era-of-customer-loyalty/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ai/",
+      "text": "AI",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/ais-impact-on-retail-a-new-era-of-customer-loyalty/",
+      "text": "AI’s Impact on Retail: A New Era of Customer Loyalty",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/social-commerce-revolution/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/social-commerce-revolution/",
+      "text": "Social Commerce Revolution: How Instagram and TikTok are Redefining Online Shopping",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/shopify-seo-best-practices-for-your-store/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/seo/",
+      "text": "SEO",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/shopify-seo-best-practices-for-your-store/",
+      "text": "Shopify SEO Best Practices for Your Store",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/the-rise-of-social-commerce/",
+      "text": "",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/category/ecommerce/",
+      "text": "eCommerce",
+      "kind": "internal",
+      "placement": "body"
+    },
+    {
+      "href": "https://jacobgaehring.com/the-rise-of-social-commerce/",
+      "text": "The Rise of Social Commerce: Transforming E-commerce Strategies",
+      "kind": "internal",
+      "placement": "body"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2023/10/jacob-g.svg",
+      "srcset": "",
+      "alt": "Digital Marketing and E-Commerce Expert",
+      "width": "93",
+      "height": "43",
+      "caption": "",
+      "section": "header#main-header",
+      "classes": ""
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png 1536w, https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know-1280x853.png 1280w, https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know-980x653.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know-480x320.png 480w",
+      "alt": "",
+      "width": "1536",
+      "height": "1024",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-image-2014"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know.png 1536w, https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know-1280x853.png 1280w, https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know-980x653.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/09/ChatGPT-Instant-Checkout-What-Merchants-Need-to-Know-480x320.png 480w",
+      "alt": "",
+      "width": "1536",
+      "height": "1024",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-image-2014"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-17.jpg 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/ChatGPT-Image-May-26-2025-12_41_33-PM.png 1024w",
+      "alt": "AEO Startups Redefine AI Marketing Strategies",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-1.webp 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image.png 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-10.jpg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-10.jpg 768w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-10.jpg 980w, https://jacobgaehring.com/wp-content/uploads/2025/05/featured-image-10.jpg 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-3.png",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-3.png 768w, https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-3.png 980w, https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-3.png 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-5.jpeg",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-5.jpeg 768w, https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-5.jpeg 980w, https://jacobgaehring.com/wp-content/uploads/2025/02/featured-image-5.jpeg 1024w",
+      "alt": "",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/02/DALL·E-2025-02-02-21.20.37-A-vibrant-Pixar-style-digital-illustration-depicting-people-engaging-in-social-commerce.-The-scene-shows-a-futuristic-shopping-environment-where-indiv.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/02/DALL·E-2025-02-02-21.20.37-A-vibrant-Pixar-style-digital-illustration-depicting-people-engaging-in-social-commerce.-The-scene-shows-a-futuristic-shopping-environment-where-indiv.webp 768w, https://jacobgaehring.com/wp-content/uploads/2025/02/DALL·E-2025-02-02-21.20.37-A-vibrant-Pixar-style-digital-illustration-depicting-people-engaging-in-social-commerce.-The-scene-shows-a-futuristic-shopping-environment-where-indiv.webp 980w, https://jacobgaehring.com/wp-content/uploads/2025/02/DALL·E-2025-02-02-21.20.37-A-vibrant-Pixar-style-digital-illustration-depicting-people-engaging-in-social-commerce.-The-scene-shows-a-futuristic-shopping-environment-where-indiv.webp 1024w",
+      "alt": "Social Commerce Revolution: How Instagram and TikTok are Redefining Online Shopping",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-30-11.41.15-A-Pixar-style-vibrant-landscape-oriented-illustration-representing-Shopify-SEO-best-practices.-The-scene-features-a-friendly-robotic-assistant-or-dig.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-30-11.41.15-A-Pixar-style-vibrant-landscape-oriented-illustration-representing-Shopify-SEO-best-practices.-The-scene-features-a-friendly-robotic-assistant-or-dig.webp 768w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-30-11.41.15-A-Pixar-style-vibrant-landscape-oriented-illustration-representing-Shopify-SEO-best-practices.-The-scene-features-a-friendly-robotic-assistant-or-dig.webp 980w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-30-11.41.15-A-Pixar-style-vibrant-landscape-oriented-illustration-representing-Shopify-SEO-best-practices.-The-scene-features-a-friendly-robotic-assistant-or-dig.webp 1024w",
+      "alt": "Shopify SEO best practices",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    },
+    {
+      "src": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-27-10.44.14-A-Pixar-style-vibrant-and-engaging-landscape-oriented-illustration-depicting-the-rise-of-social-commerce.-The-scene-features-a-person-doing-a-livestr.webp",
+      "srcset": "https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-27-10.44.14-A-Pixar-style-vibrant-and-engaging-landscape-oriented-illustration-depicting-the-rise-of-social-commerce.-The-scene-features-a-person-doing-a-livestr.webp 768w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-27-10.44.14-A-Pixar-style-vibrant-and-engaging-landscape-oriented-illustration-depicting-the-rise-of-social-commerce.-The-scene-features-a-person-doing-a-livestr.webp 980w, https://jacobgaehring.com/wp-content/uploads/2025/01/DALL·E-2025-01-27-10.44.14-A-Pixar-style-vibrant-and-engaging-landscape-oriented-illustration-depicting-the-rise-of-social-commerce.-The-scene-features-a-person-doing-a-livestr.webp 1024w",
+      "alt": "The Rise of Social Commerce: Transforming E-commerce Strategies",
+      "width": "",
+      "height": "",
+      "caption": "",
+      "section": "body",
+      "classes": "wp-post-image"
+    }
+  ],
+  "forms": [],
+  "buttons": [],
+  "iframes": [],
+  "videos": [],
+  "embeds": {
+    "youtube": false,
+    "vimeo": false,
+    "google_maps": false
+  },
+  "divi": {
+    "sections": [
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_0_tb_body et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_body",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_body"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_1_tb_body et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_1_tb_body",
+              "et_pb_column_1_2 et_pb_column_2_tb_body"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_2_tb_body et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_2 et_pb_column_3_tb_body",
+              "et_pb_column_1_2 et_pb_column_4_tb_body"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_1_tb_body et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_3_tb_body et_pb_equal_columns",
+            "columns": [
+              "et_pb_column_1_3 et_pb_column_5_tb_body",
+              "et_pb_column_1_3 et_pb_column_6_tb_body",
+              "et_pb_column_1_3 et_pb_column_7_tb_body et_pb_column_empty"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_with_border et_pb_section et_pb_section_2_tb_body et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_4_tb_body",
+            "columns": [
+              "et_pb_column_1_4 et_pb_column_8_tb_body",
+              "et_pb_column_3_4 et_pb_column_9_tb_body"
+            ]
+          },
+          {
+            "classes": "et_pb_row et_pb_row_5_tb_body",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_10_tb_body"
+            ]
+          }
+        ]
+      },
+      {
+        "classes": "et_pb_section et_pb_section_1_tb_footer et_animated et_pb_with_background et_section_regular",
+        "rows": [
+          {
+            "classes": "et_pb_row et_pb_row_0_tb_footer et_animated",
+            "columns": [
+              "et_pb_column_4_4 et_pb_column_0_tb_footer"
+            ]
+          }
+        ]
+      }
+    ],
+    "module_counts": {
+      "dipi_blog_slider": 1,
+      "dipi_reading_progress_bar": 4,
+      "dipi_tile_scroll": 2,
+      "et_pb_code": 1,
+      "et_pb_image": 2,
+      "et_pb_post_content": 1,
+      "et_pb_post_title": 4,
+      "et_pb_text": 2
+    },
+    "modules": [
+      {
+        "type": "dipi_reading_progress_bar",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_reading_progress_bar",
+        "id": "",
+        "custom": [
+          "dipi-reading-progress-wrap"
+        ]
+      },
+      {
+        "type": "dipi_reading_progress_bar",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_reading_progress_bar",
+        "id": "",
+        "custom": [
+          "dipi-reading-progress-wrap"
+        ]
+      },
+      {
+        "type": "et_pb_post_title",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_tile_scroll",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_image",
+        "id": "",
+        "custom": [
+          "et_animated",
+          "et-waypoint"
+        ]
+      },
+      {
+        "type": "et_pb_post_title",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_tile_scroll",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_post_title",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_post_title",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_post_content",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "dipi_blog_slider",
+        "id": "",
+        "custom": []
+      },
+      {
+        "type": "et_pb_text",
+        "id": "",
+        "custom": [
+          "et_animated"
+        ]
+      },
+      {
+        "type": "et_pb_code",
+        "id": "cal",
+        "custom": []
+      }
+    ],
+    "custom_ids": [
+      "1_Shoppers_search_naturally",
+      "2_Compare_options_in_one_place",
+      "3_Purchase_inside_ChatGPT",
+      "4_Payments_speed",
+      "5_Post-purchase_tracking",
+      "AEO_Startups_Redefine_AI_Marketing_Strategies",
+      "AI_Boosts_Retail_Sales_by_25_with_Personalized_Offers",
+      "AI_Boosts_Walkability_and_Retail_Efficiency",
+      "AI_Chatbots_Transform_Online_Retail_Experience",
+      "AI_Max_Redefines_Marketing_Strategies_Amid_Traffic_Declines",
+      "AI_Tools_Transform_Design_and_HR_Landscapes",
+      "AIs_Impact_on_Retail_A_New_Era_of_Customer_Loyalty",
+      "A_Quick_path_Shopify_Etsy",
+      "Availability_rollout",
+      "B_ACP_integration_flexible_enterprise",
+      "ChatGPT_Instant_Checkout_What_Merchants_Need_to_Know",
+      "ChatGPT_Instant_Checkout_What_Merchants_Need_to_Know-2",
+      "Discovery_fees_and_fairness",
+      "FAQ",
+      "How_Instant_Checkout_works_end-to-end",
+      "Implementation_paths_for_merchants_dev_teams",
+      "Practical_checklist_to_get_started",
+      "Product_feed",
+      "Shopify_SEO_Best_Practices_for_Your_Store",
+      "Social_Commerce_Revolution_How_Instagram_and_TikTok_are_Redefining_Online_Shopping",
+      "The_Rise_of_Social_Commerce_Transforming_E-commerce_Strategies",
+      "Why_this_matters_for_ecommerce_teams",
+      "cal",
+      "dipi-logo-js",
+      "dipi-popup-maker-container",
+      "dipi-popup-maker-modernizr-js",
+      "dipi-popup-maker-popup-effect-css",
+      "dipi-popup-maker-popup-effect-js",
+      "dipi_animate-css",
+      "dipi_blog_slider_public-js",
+      "dipi_font-css",
+      "dipi_general-css",
+      "dipi_public_js-js",
+      "dipi_reading_progress_bar_public-js",
+      "dipi_swiper-css",
+      "dipi_swiper-js",
+      "dipi_tile_scroll_public-js",
+      "divi-custom-script-js",
+      "divi-custom-script-js-extra",
+      "divi-dynamic-critical-inline-css",
+      "divi-dynamic-late-css",
+      "divi-pixel-frontend-bundle-js",
+      "divi-pixel-styles-css",
+      "divi-style-inline-inline-css",
+      "et-boc",
+      "et-builder-googlefonts-cached-inline",
+      "et-builder-modules-script-sticky-js",
+      "et-builder-modules-script-sticky-js-extra",
+      "et-core-common-js",
+      "et-core-unified-tb-1195-tb-1450-deferred-2010-cached-inline-styles",
+      "et-critical-inline-css",
+      "et-divi-customizer-global-cached-inline-styles",
+      "et-divi-open-sans-inline-css",
+      "et-main-area",
+      "et-top-navigation",
+      "et_mobile_nav_menu",
+      "exit-intent-js",
+      "ez-toc-container",
+      "ez-toc-css",
+      "ez-toc-inline-css",
+      "ez-toc-jquery-sticky-kit-js",
+      "ez-toc-js-cookie-js",
+      "ez-toc-js-js",
+      "ez-toc-js-js-extra",
+      "ez-toc-scroll-scriptjs-js",
+      "ez-toc-scroll-scriptjs-js-extra",
+      "faq-heading",
+      "fitvids-js",
+      "footer",
+      "global-styles-inline-css",
+      "jquery-core-js",
+      "jquery-js-after",
+      "jquery-migrate-js",
+      "logo",
+      "main-content",
+      "main-header",
+      "main-header-bar-mobile-css",
+      "mobile-menu-collapse-submenu-css",
+      "mobile-menu-collapse-submenu-js",
+      "mobile-menu-fullscreen-css",
+      "mobile-menu-fullscreen-js",
+      "mobile-menu-styles-css",
+      "mobile-submenu-styles-partial",
+      "page-container",
+      "primary-menu-position",
+      "primary-menu-styles-css",
+      "top-header-bar-css",
+      "top-menu",
+      "top-menu-nav",
+      "wp-block-library-css",
+      "wp-block-library-theme-inline-css"
+    ],
+    "custom_classes_sample": [
+      "anim_direct_row",
+      "anim_start_left",
+      "box-shadow-overlay",
+      "calendly-inline-widget",
+      "category-aeo",
+      "category-ai",
+      "category-ai-development",
+      "category-ai-marketing",
+      "category-ai-seo",
+      "category-ecommerce",
+      "category-seo",
+      "clearfix",
+      "closed",
+      "container",
+      "current_page_parent",
+      "dipi-anim-preload",
+      "dipi-archive-",
+      "dipi-blog-post",
+      "dipi-blog-post-overlay",
+      "dipi-blog-post-overlay-link",
+      "dipi-blog-slider-main",
+      "dipi-blog-slider-wrapper",
+      "dipi-button-wrapper",
+      "dipi-categories",
+      "dipi-collapse-submenu-mobile",
+      "dipi-content-text",
+      "dipi-custom-archive-page",
+      "dipi-desc",
+      "dipi-entry-featured-image-url",
+      "dipi-entry-title",
+      "dipi-fix-search-icon",
+      "dipi-mobile-menu-fullscreen",
+      "dipi-post-content",
+      "dipi-reading-progress",
+      "dipi-reading-progress-fill",
+      "dipi-reading-progress-main",
+      "dipi-reading-progress-top",
+      "dipi-reading-progress-wrap",
+      "dipi-sbn0",
+      "dipi-sbp0",
+      "dipi-tile-scroll-content",
+      "dipi-tile-scroll-content-wrapper",
+      "dipi-tile-scroll-items",
+      "dipi-tile-scroll-overlay",
+      "dipi-zoomin",
+      "entry-title",
+      "et-boc",
+      "et-db",
+      "et-l",
+      "et-l--body",
+      "et-l--footer",
+      "et-last-child",
+      "et-tb-has-body",
+      "et-tb-has-footer",
+      "et-tb-has-template",
+      "et-waypoint",
+      "ez-toc-container-direction",
+      "ez-toc-heading-1",
+      "ez-toc-heading-10",
+      "ez-toc-heading-11",
+      "ez-toc-heading-12",
+      "ez-toc-heading-13",
+      "ez-toc-heading-14",
+      "ez-toc-heading-15",
+      "ez-toc-heading-2",
+      "ez-toc-heading-3",
+      "ez-toc-heading-4",
+      "ez-toc-heading-5",
+      "ez-toc-heading-6",
+      "ez-toc-heading-7",
+      "ez-toc-heading-8",
+      "ez-toc-heading-9",
+      "ez-toc-heading-level-2",
+      "ez-toc-heading-level-3",
+      "ez-toc-link",
+      "ez-toc-list",
+      "ez-toc-list-level-1",
+      "ez-toc-list-level-3",
+      "ez-toc-page-1",
+      "ez-toc-section",
+      "ez-toc-section-end",
+      "ez-toc-title",
+      "ez-toc-title-container",
+      "ez-toc-title-toggle",
+      "ez-toc-v2_0_71",
+      "ez-toc-white",
+      "faq",
+      "has-alpha-channel-opacity",
+      "has-box-shadow-overlay",
+      "logo_container",
+      "logo_helper",
+      "mobile_menu_bar",
+      "mobile_menu_bar_toggle",
+      "mobile_nav",
+      "nav",
+      "osx",
+      "postid-2010",
+      "preloading",
+      "published",
+      "select_page",
+      "show_on_hover",
+      "single",
+      "single-format-standard",
+      "single-post",
+      "sub-menu",
+      "swiper-arrow-button",
+      "swiper-button-next",
+      "swiper-button-prev",
+      "swiper-container",
+      "swiper-container-horizontal",
+      "yoast-schema-graph"
+    ],
+    "has_divi_builder": true
+  },
+  "menus": [
+    {
+      "id": "top-menu",
+      "classes": "nav",
+      "items": [
+        "AEO",
+        "Ecommerce",
+        "Web Design",
+        "Email & SMS Automation",
+        "DESIGN",
+        "BRANDING",
+        "LOGOS",
+        "PRODUCT DESIGN",
+        "PHOTOGRAPHY",
+        "VIDEO PRODUCTION",
+        "CASE STUDIES",
+        "BLU SCARPA BRANDING",
+        "JUSTIN JESSO TOUR MERCH",
+        "PALM TREE COACHELLA",
+        "Blog"
+      ]
+    }
+  ],
+  "widget_areas": [],
+  "shortcode_leftovers": [],
+  "content_markdown_file": "pages/chatgpt-instant-checkout-merchant-guide.md",
+  "raw_html_file": "raw/html/chatgpt-instant-checkout-merchant-guide.html"
+}
