@@ -1,10 +1,11 @@
 {
-  "name": "task-tracker",
+  "name": "cadence-landing",
   "version": "1.0.0",
   "private": true,
-  "description": "Framework-free single-page task tracker with themes, filters, and localStorage persistence.",
+  "description": "Cadence — agentic CRM landing page. Framework-free static site, Vercel-ready.",
   "scripts": {
-    "test": "node --test",
-    "start": "python3 -m http.server 8000"
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "deploy": "vercel"
   }
 }

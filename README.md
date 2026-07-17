@@ -1,50 +1,45 @@
-# Task Tracker
+# Cadence — Agentic CRM Landing Page
 
-A polished single-page task tracker built with plain HTML, CSS, and JavaScript — no frameworks, no build step.
+A single-page marketing site for **Cadence**, a fictional agentic CRM company. Built with plain HTML, CSS, and JavaScript — no frameworks, no build step — and deployable to Vercel as a static site.
 
-## Features
+## Design
 
-- **Add tasks** — type and press Enter (or click Add); blank titles are rejected
-- **Complete tasks** — checkbox toggles a strikethrough completed state
-- **Edit tasks** — pencil button or double-click the title; Enter saves, Esc cancels
-- **Delete tasks** — trash button removes a task instantly
-- **Filters** — All / Active / Completed views with live counts
-- **Persistence** — tasks survive reloads via `localStorage` (key `tasktracker.tasks.v1`)
-- **Empty state** — contextual message when a filter has nothing to show
-- **Light/dark theme** — toggle in the header; respects `prefers-color-scheme` on first visit and remembers your choice
-- **Responsive** — full-width layout with touch-friendly controls on small screens
-- **Extras** — "Clear completed" button, item counter, keyboard accessible, reduced-motion support
+"Command deck" aesthetic: editorial **Fraunces** serif typography on deep onyx, acid-chartreuse accents, **Space Mono** for data details, film-grain overlay, and a floating agent-dashboard mockup with live sparklines.
 
-## Project structure
+- Hero with animated agent command-deck and rotating fleet feed
+- Logo marquee, problem/solution "shift" cards with animated strikethrough
+- Four-agent fleet cards (Prospector, Nurturer, Scribe, Sentinel)
+- Count-up proof metrics, testimonial, 3-step how-it-works
+- Angled ticker band, 3-tier pricing, email-capture CTA with validation
+- **Dual theme**: onyx (dark) ⇄ paper (light), persisted to `localStorage`
+- Scroll-progress bar, IntersectionObserver reveals, `prefers-reduced-motion` support, responsive down to mobile
 
-```
-index.html          markup and task template
-css/styles.css      design tokens (light/dark), layout, responsive rules
-js/store.js         TaskStore — state, filters, and localStorage persistence
-js/app.js           DOM wiring between the page and TaskStore
-tests/store.test.js automated tests (Node built-in test runner)
-```
+## Run locally
 
-`js/store.js` is environment-agnostic: it runs in the browser (`window.TaskStore`) and in Node (`require`), which is what makes it directly testable.
-
-## Run the app
-
-No dependencies are needed. Serve the folder with any static file server:
+No dependencies. Serve the folder with any static server:
 
 ```bash
-cd /workspace/project
-npm start                 # python3 -m http.server 8000
+npm start          # python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000>. Any equivalent server works too, e.g. `npx serve` or opening `index.html` directly in a browser.
+Then open <http://localhost:8000>.
 
-## Run the tests
+## Deploy to Vercel
 
-Requires Node.js 18+ (uses the built-in `node:test` runner — no packages to install):
+Zero-config — the repo deploys as a static site. `vercel.json` adds security headers and immutable caching for `css/` and `js/` assets.
 
 ```bash
-cd /workspace/project
-npm test                  # node --test
+npx vercel          # preview deploy
+npx vercel --prod   # production
 ```
 
-The suite covers the core task operations end to end: add (including input validation), toggle, edit, delete, clear-completed, All/Active/Completed filters, item counts, persistence round-trips through an in-memory Web Storage implementation, recovery from corrupt or malformed stored data, and subscriber notifications.
+Or import the repo in the Vercel dashboard; it will be detected as "Other" with no build command and the repo root as the output directory.
+
+## Structure
+
+```
+index.html      all page markup (semantic sections, inline SVG icons)
+css/styles.css  design tokens (onyx/paper themes), layout, animations
+js/main.js      theme toggle, reveals, count-ups, feed rotation, form validation
+vercel.json     headers + caching rules
+```
