@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { getSettings, getFeaturedProjects, getProjects, getArticles, getServices } from "@/lib/content";
+import { getSettings, getFeaturedProjects, getProjects, getArticles, getServices, getSubServicesFor } from "@/lib/content";
 import { PRACTICE_VERBS, TOOL_INDEX, HERO_META } from "@/content/home";
 
 /**
@@ -197,6 +197,15 @@ export default function HomePage() {
                 </div>
                 <p className="font-display mt-4 text-xl font-semibold">{s.title}</p>
                 <p className="mt-2 text-sm leading-relaxed text-ink2">{s.summary}</p>
+                {getSubServicesFor(s.slug).length > 0 ? (
+                  <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-1">
+                    {getSubServicesFor(s.slug).map((sub) => (
+                      <li key={sub.slug} className="text-xs font-medium text-mut">
+                        {sub.title}
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
               </Link>
             ))}
           </div>

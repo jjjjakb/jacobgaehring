@@ -1,28 +1,31 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getService, getServices, getSettings } from "@/lib/content";
+import { getAnyService, getService, getSubServices, getSubServicesFor, getServices, getSettings } from "@/lib/content";
 import { buildMetadata } from "@/lib/seo/metadata";
 import { serviceJsonLd, breadcrumbJsonLd, JsonLd } from "@/lib/seo/jsonld";
 import Breadcrumbs from "@/components/content/Breadcrumbs";
 
 export function generateStaticParams() {
-  return getServices().map((s) => ({ slug: s.slug }));
+  return [...getServices(), ...getSubServices()].map((s) => ({ slug: s.slug }));
 }
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const s = getService(params.slug);
+  const s = getAnyService(params.slug);
   if (!s) return {};
   return buildMetadata({ title: `${s.title} — ${s.tagline}`, description: s.summary, path: `/services/${s.slug}`, seo: s.seo });
 }
 
 export default function ServicePage({ params }: { params: { slug: string } }) {
-  const service = getService(params.slug);
+  const service = getAnyService(params.slug);
   if (!service) notFound();
   const settings = getSettings();
+  const parent = service.parent ? getService(service.parent) : undefined;
+  const children = service.parent ? [] : getSubServicesFor(service.slug);
   const crumbs = [
     { name: "Home", href: "/" },
     { name: "Services", href: "/services" },
+    ...(parent ? [{ name: parent.title, href: `/services/${parent.slug}` }] : []),
     { name: service.title, href: `/services/${service.slug}` },
   ];
 
@@ -34,8 +37,10 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
 
         <header className="grid grid-cols-1 gap-8 border-b border-line pb-16 md:grid-cols-12">
           <div className="md:col-span-7">
-            <p className="tnum label text-accent">{service.index} / {service.title}</p>
-            <h1 className="display-hero mt-4 text-[clamp(2.75rem,9vw,8rem)]">{service.title}</h1>
+            <p className="tnum label text-accent">
+              {parent ? `${parent.title} · ` : ""}{service.title}
+            </p>
+            <h1 className="display-hero mt-4 text-[clamp(2.25rem,6vw,4.5rem)]">{service.title}</h1>
             <p className="mt-4 max-w-md text-lg font-medium text-ink2">{service.tagline}</p>
           </div>
           <div className="flex items-end md:col-span-5">
@@ -43,14 +48,32 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           </div>
         </header>
 
+        {/* Sub-services (on cluster pages) */}
+        {children.length > 0 ? (
+          <section className="border-b border-line py-16" aria-label="Specialized services">
+            <h2 className="label text-accent">Specialized services</h2>
+            <div className="mt-8 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
+              {children.map((c) => (
+                <Link key={c.slug} href={`/services/${c.slug}`} className="group bg-surface p-6 transition-colors hover:bg-bg">
+                  <div className="flex items-baseline justify-between gap-4">
+                    <p className="font-display text-lg font-semibold">{c.title}</p>
+                    <span className="text-mut transition-transform duration-300 group-hover:translate-x-1 group-hover:text-ink" aria-hidden>→</span>
+                  </div>
+                  <p className="mt-2 text-sm leading-relaxed text-ink2">{c.tagline}</p>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ) : null}
+
         {/* Capabilities */}
         <section className="grid grid-cols-1 gap-10 border-b border-line py-16 md:grid-cols-12" aria-label="Capabilities">
           <div className="md:col-span-4">
             <h2 className="label text-accent">Capabilities</h2>
           </div>
-          <ul className="grid grid-cols-1 gap-px bg-line sm:grid-cols-2 md:col-span-8">
+          <ul className="grid grid-cols-1 gap-px overflow-hidden rounded-xl bg-line sm:grid-cols-2 md:col-span-8">
             {service.capabilities.map((c) => (
-              <li key={c} className="bg-bg p-5 font-display text-xl font-bold">
+              <li key={c} className="bg-surface p-5 font-display text-lg font-semibold">
                 {c}
               </li>
             ))}

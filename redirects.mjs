@@ -380,17 +380,17 @@ const redirects = [
   },
   {
     "source": "/digital-marketing-services/ecommerce-services/bigcommerce-development",
-    "destination": "/services/ecommerce",
+    "destination": "/services/bigcommerce-development",
     "permanent": true
   },
   {
     "source": "/digital-marketing-services/ecommerce-services/shopify-development",
-    "destination": "/services/ecommerce",
+    "destination": "/services/shopify-development",
     "permanent": true
   },
   {
     "source": "/digital-marketing-services/ecommerce-services/woocommerce-development",
-    "destination": "/services/ecommerce",
+    "destination": "/services/woocommerce-development",
     "permanent": true
   },
   {
@@ -400,12 +400,12 @@ const redirects = [
   },
   {
     "source": "/digital-marketing-services/web-design",
-    "destination": "/services/web-design-development",
+    "destination": "/services/web-design",
     "permanent": true
   },
   {
     "source": "/digital-marketing-services/wordpress-web-design-portland",
-    "destination": "/services/web-design-development",
+    "destination": "/services/wordpress-development",
     "permanent": true
   },
   {
@@ -440,17 +440,17 @@ const redirects = [
   },
   {
     "source": "/ecommerce-strategy-optimization",
-    "destination": "/services/ecommerce",
+    "destination": "/services/ecommerce-strategy",
     "permanent": true
   },
   {
     "source": "/email-sms-and-marketing-automation",
-    "destination": "/services/marketing-systems",
+    "destination": "/services/email-sms-marketing",
     "permanent": true
   },
   {
     "source": "/email-sms-and-marketing-automation/klaviyo-flow-setup",
-    "destination": "/services/marketing-systems",
+    "destination": "/services/klaviyo-implementation",
     "permanent": true
   },
   {
@@ -495,7 +495,7 @@ const redirects = [
   },
   {
     "source": "/klaviyo-flow-setup",
-    "destination": "/services/marketing-systems",
+    "destination": "/services/klaviyo-implementation",
     "permanent": true
   },
   {

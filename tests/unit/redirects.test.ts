@@ -31,7 +31,10 @@ describe("redirect map", () => {
 
   it("key legacy URLs redirect to the right destination", () => {
     const map = new Map(redirects.map((r) => [r.source, r.destination]));
-    expect(map.get("/klaviyo-flow-setup")).toBe("/services/marketing-systems");
+    expect(map.get("/klaviyo-flow-setup")).toBe("/services/klaviyo-implementation");
+    expect(map.get("/digital-marketing-services/ecommerce-services/shopify-development")).toBe(
+      "/services/shopify-development"
+    );
     expect(map.get("/digital-marketing-services/ecommerce-services")).toBe("/services/ecommerce");
     expect(map.get("/feed")).toBe("/feed.xml");
   });

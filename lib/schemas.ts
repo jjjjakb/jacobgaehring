@@ -55,7 +55,7 @@ export type Project = z.infer<typeof ProjectSchema>;
 
 export const ServiceSchema = z.object({
   slug: z.string(),
-  index: z.string(), // "01".."04"
+  index: z.string(), // "01".."04" for clusters, "01.1" etc. for sub-services
   title: z.string(),
   tagline: z.string(),
   summary: z.string(),
@@ -64,6 +64,7 @@ export const ServiceSchema = z.object({
   relatedProjects: z.array(z.string()).default([]),
   faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   cta: z.string().default("Start a project"),
+  parent: z.string().optional(), // slug of the parent cluster for sub-services
   seo: SEOMetaSchema.default({}),
 });
 export type Service = z.infer<typeof ServiceSchema>;

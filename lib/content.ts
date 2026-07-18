@@ -1,5 +1,5 @@
 import { settings } from "@/content/settings";
-import { services, serviceBySlug } from "@/content/services";
+import { services, serviceBySlug, subServices, subServiceBySlug } from "@/content/services";
 import { projects, projectBySlug, featuredProjects } from "@/content/projects";
 import { articles, articleBySlug, allTopics } from "@/content/insights/articles";
 import {
@@ -33,6 +33,24 @@ export function getServices(): Service[] {
 export function getService(slug: string): Service | undefined {
   const s = serviceBySlug.get(slug);
   return s ? ServiceSchema.parse(s) : undefined;
+}
+
+// Sub-services (granular pages under each cluster)
+let _subServices: Service[] | null = null;
+export function getSubServices(): Service[] {
+  if (!_subServices) _subServices = subServices.map((s) => ServiceSchema.parse(s));
+  return _subServices;
+}
+export function getSubServicesFor(parentSlug: string): Service[] {
+  return getSubServices().filter((s) => s.parent === parentSlug);
+}
+export function getSubService(slug: string): Service | undefined {
+  const s = subServiceBySlug.get(slug);
+  return s ? ServiceSchema.parse(s) : undefined;
+}
+/** Resolve any service slug — cluster or sub-service — for the [slug] route. */
+export function getAnyService(slug: string): Service | undefined {
+  return getService(slug) ?? getSubService(slug);
 }
 
 let _projects: Project[] | null = null;
