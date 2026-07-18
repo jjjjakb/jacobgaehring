@@ -35,7 +35,7 @@ export default function AboutPage() {
             </h1>
           </div>
           <div className="relative md:col-span-5">
-            <div className="overflow-hidden bg-graphite">
+            <div className="overflow-hidden bg-line">
               <Image
                 src="/images/portrait.jpg"
                 alt={`Portrait of ${s.name}`}
@@ -55,7 +55,7 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 gap-16 py-16 md:grid-cols-12">
           <div className="md:col-span-7">
             <h2 className="label text-accent">The short version</h2>
-            <div className="mt-6 space-y-5 text-lg leading-relaxed text-paper/85">
+            <div className="mt-6 space-y-5 text-lg leading-relaxed text-ink2">
               <p>
                 My work sits between strategy, creative direction, technology, and operations. I&rsquo;ve
                 worked across agency environments, e-commerce, digital marketing, web production,
@@ -82,7 +82,7 @@ export default function AboutPage() {
               ].map(([t, d]) => (
                 <li key={t} className="flex gap-4 border-b border-line pb-4">
                   <span className="display-1 min-w-[10rem] text-lg">{t}</span>
-                  <span className="text-paper/70">{d}</span>
+                  <span className="text-ink2">{d}</span>
                 </li>
               ))}
             </ul>
@@ -91,32 +91,32 @@ export default function AboutPage() {
           {/* Sidebar facts */}
           <aside className="md:col-span-5">
             <div className="border border-line p-8">
-              <p className="label text-mid">Details</p>
+              <p className="label text-mut">Details</p>
               <dl className="mt-6 space-y-5">
                 <div>
-                  <dt className="label text-mid">Location</dt>
-                  <dd className="mt-1 text-paper/90">{s.location}</dd>
+                  <dt className="label text-mut">Location</dt>
+                  <dd className="mt-1 text-ink2">{s.location}</dd>
                 </div>
                 {s.yearsExperience ? (
                   <div>
-                    <dt className="label text-mid">Experience</dt>
-                    <dd className="mt-1 text-paper/90">{s.yearsExperience}+ years</dd>
+                    <dt className="label text-mut">Experience</dt>
+                    <dd className="mt-1 text-ink2">{s.yearsExperience}+ years</dd>
                   </div>
                 ) : null}
                 <div>
-                  <dt className="label text-mid">Availability</dt>
-                  <dd className="mt-1 flex items-center gap-2 text-paper/90">
+                  <dt className="label text-mut">Availability</dt>
+                  <dd className="mt-1 flex items-center gap-2 text-ink2">
                     <span className="h-2 w-2 rounded-full bg-accent" aria-hidden />
                     {s.availability}
                   </dd>
                 </div>
                 <div>
-                  <dt className="label text-mid">Contact</dt>
+                  <dt className="label text-mut">Contact</dt>
                   <dd className="mt-1 space-y-1">
-                    <a href={`mailto:${s.email}`} className="block text-paper/90 underline underline-offset-4 hover:text-accent">
+                    <a href={`mailto:${s.email}`} className="block text-ink2 underline underline-offset-4 hover:text-accent">
                       {s.email}
                     </a>
-                    <a href={s.linkedinUrl} target="_blank" rel="noopener noreferrer" className="block text-paper/90 underline underline-offset-4 hover:text-accent">
+                    <a href={s.linkedinUrl} target="_blank" rel="noopener noreferrer" className="block text-ink2 underline underline-offset-4 hover:text-accent">
                       LinkedIn ↗
                     </a>
                   </dd>
@@ -138,10 +138,10 @@ export default function AboutPage() {
 
             {s.clients.length > 0 ? (
               <div className="mt-8">
-                <p className="label text-mid">Selected clients</p>
+                <p className="label text-mut">Selected clients</p>
                 <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
                   {s.clients.map((c) => (
-                    <li key={c} className="font-display text-lg font-bold text-paper/70">
+                    <li key={c} className="font-display text-lg font-bold text-ink2">
                       {c}
                     </li>
                   ))}

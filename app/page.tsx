@@ -1,195 +1,148 @@
 import Link from "next/link";
-import { getSettings, getFeaturedProjects, getProjects, getArticles } from "@/lib/content";
-import { PRACTICE_VERBS, TOOL_INDEX, HERO_META } from "@/content/home";
-import HomeClient from "@/components/animation/HomeClient";
 import Image from "next/image";
+import { getSettings, getFeaturedProjects, getProjects, getArticles, getServices } from "@/lib/content";
+import { PRACTICE_VERBS, TOOL_INDEX, HERO_META } from "@/content/home";
 
 /**
- * Homepage — static, semantic composition of all scenes in document order.
- * Every scene is fully readable and navigable with JavaScript and motion
- * disabled. The HomeClient layer adds the scroll choreography on top.
+ * Homepage — calm, editorial, 2026-direction. Light warm background, quiet
+ * typography, generous whitespace. No loader, no scroll choreography.
  */
 export default function HomePage() {
   const settings = getSettings();
   const featured = getFeaturedProjects();
   const results = getProjects().find((p) => p.slug === "ecommerce-growth");
-  const services = [
-    { n: "01", slug: "ecommerce", title: "Grow" },
-    { n: "02", slug: "web-design-development", title: "Build" },
-    { n: "03", slug: "marketing-systems", title: "Connect" },
-    { n: "04", slug: "aeo", title: "Position" },
-  ];
+  const services = getServices();
   const latestArticles = getArticles().slice(0, 3);
 
   return (
-    <HomeClient>
-      {/* ============ 00 — LOADER (progressive; see HomeClient) ============ */}
-      <div
-        id="loader"
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-[90] flex items-center justify-center bg-carbon"
-      >
-        {/* Remove the loader immediately (before hydration) for reduced-motion users
-            or when JS is unavailable-as-animation — keeps content accessible. */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){var l=document.getElementById('loader');l&&l.remove();}}catch(e){}`,
-          }}
-        />
-        <div className="text-center">
-          <p className="display-1 text-5xl">
-            JG <span className="text-mid">/ 00</span>
-          </p>
-          <p className="label mt-3 text-mid">Assembling system</p>
-          <div className="mt-6 h-px w-56 bg-line">
-            <div id="loader-bar" className="h-px w-0 bg-accent" />
+    <>
+      {/* ============ HERO ============ */}
+      <section id="hero" aria-labelledby="hero-title" className="pt-[var(--nav-h)]">
+        <div className="container-site grid grid-cols-1 items-center gap-14 py-20 md:py-28 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <p className="label text-mut">Jacob Gaehring — Digital strategy & systems</p>
+            <h1 id="hero-title" className="display-hero mt-5 text-[clamp(2.6rem,6.5vw,5rem)]">
+              Strategy into systems<span className="text-accent">.</span>
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink2">
+              I help organizations connect strategy, e-commerce, marketing technology, design, and
+              development — so ideas are carried all the way through implementation and improved by
+              real results.
+            </p>
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <Link href="/work" className="btn btn-solid">
+                View selected work
+              </Link>
+              <Link href="/contact" className="btn">
+                Start a project
+              </Link>
+            </div>
+            <ul className="mt-10 flex flex-wrap gap-x-6 gap-y-2">
+              {HERO_META.map((m) => (
+                <li key={m} className="label text-mut">
+                  {m}
+                </li>
+              ))}
+            </ul>
           </div>
-          <p id="loader-pct" className="tnum label mt-3 text-mid">
-            0%
-          </p>
-        </div>
-      </div>
 
-      {/* ============ 01 — HERO ============ */}
-      <section
-        id="hero"
-        aria-labelledby="hero-title"
-        className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden pt-[var(--nav-h)]"
-      >
-        <div className="container-site flex flex-1 flex-col justify-center">
-          {/* metadata row */}
-          <ul id="hero-meta" className="mb-8 flex flex-wrap gap-x-6 gap-y-2">
-            {HERO_META.map((m) => (
-              <li key={m} className="label text-mid">
-                {m}
+          <div className="lg:col-span-5">
+            <figure className="overflow-hidden rounded-2xl border border-line bg-surface">
+              <Image
+                src="/images/portrait.jpg"
+                alt={`Portrait of ${settings.name}`}
+                width={900}
+                height={900}
+                sizes="(min-width:1024px) 40vw, 100vw"
+                className="aspect-[4/5] w-full object-cover"
+                priority
+              />
+            </figure>
+            <div className="mt-4 flex items-center justify-between">
+              <p className="label flex items-center gap-2 text-mut">
+                <span className="inline-block h-2 w-2 rounded-full bg-accent" aria-hidden />
+                {settings.availability}
+              </p>
+              <p className="label text-mut">{settings.location}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ HOW I WORK ============ */}
+      <section id="practice" aria-labelledby="practice-title" className="border-t border-line">
+        <div className="container-site py-20 md:py-24">
+          <div className="max-w-2xl">
+            <p className="label text-accent">How I work</p>
+            <h2 id="practice-title" className="display-1 mt-4 text-[clamp(1.75rem,3.5vw,2.5rem)]">
+              From strategy to a working system
+            </h2>
+            <p className="mt-4 text-base leading-relaxed text-ink2">
+              Every engagement follows the same arc: define, shape, build, connect, and refine. It
+              keeps the work grounded in outcomes, not deliverables.
+            </p>
+          </div>
+          <ol className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-5">
+            {PRACTICE_VERBS.map((v, i) => (
+              <li key={v.verb} className="bg-surface p-6">
+                <span className="tnum label text-mut">{String(i + 1).padStart(2, "0")}</span>
+                <p className="font-display mt-3 text-lg font-semibold capitalize">{v.verb.toLowerCase()}</p>
+                <p className="mt-2 text-sm leading-relaxed text-ink2">{v.detail}</p>
               </li>
             ))}
-          </ul>
-
-          <h1 id="hero-title" className="display-hero select-none">
-            <span className="hero-line block overflow-hidden">
-              <span className="hero-word block text-[clamp(3.5rem,16vw,15rem)]">
-                JACO<span className="hero-j">B</span>
-              </span>
-            </span>
-            <span className="hero-line block overflow-hidden">
-              <span className="hero-word block text-[clamp(3.5rem,16vw,15rem)]">
-                GAEHRIN<span className="hero-g">G</span>
-              </span>
-            </span>
-          </h1>
-
-          <p id="hero-tag" className="display-1 mt-6 text-[clamp(1.25rem,4vw,3rem)] text-accent">
-            Strategy into systems.
-          </p>
-          <p id="hero-sub" className="mt-6 max-w-xl text-base leading-relaxed text-paper/80 md:text-lg">
-            Digital strategy, e-commerce, automation, design, and development for organizations
-            that need ideas carried through implementation.
-          </p>
-
-          <div id="hero-cta" className="mt-10 flex flex-wrap gap-4">
-            <Link href="/work" className="btn btn-solid">
-              View selected work
-            </Link>
-            <Link href="/contact" className="btn">
-              Start a project ↗
-            </Link>
-          </div>
-        </div>
-
-        {/* hero baseline: calibration rule becomes grid baseline */}
-        <div className="container-site flex items-end justify-between pb-8">
-          <p className="label text-mid">
-            <span className="mr-2 inline-block h-2 w-2 rounded-full bg-accent align-middle" aria-hidden />
-            {settings.availability}
-          </p>
-          <p className="label hidden text-mid sm:block">{settings.location}</p>
-          <p className="label text-mid">Scroll to explore ↓</p>
-        </div>
-        <div id="hero-baseline" className="h-px w-full bg-line" aria-hidden />
-      </section>
-
-      {/* ============ 02 — THE PRACTICE ============ */}
-      <section id="practice" aria-labelledby="practice-title" className="relative border-t border-line py-28">
-        <div className="container-site">
-          <p className="label text-accent">02 / The practice</p>
-          <h2 id="practice-title" className="sr-only">
-            Think, design, build, connect, improve
-          </h2>
-          <div className="mt-10 space-y-2">
-            {PRACTICE_VERBS.map((v, i) => (
-              <div
-                key={v.verb}
-                className="practice-row grid grid-cols-1 items-baseline gap-2 border-b border-line py-5 md:grid-cols-12 md:gap-6"
-              >
-                <span className="tnum label text-mid md:col-span-1">0{i + 1}</span>
-                <span className="practice-verb display-1 text-[clamp(2.25rem,8vw,7rem)] leading-none md:col-span-5">
-                  {v.verb}
-                </span>
-                <span className="max-w-md text-sm leading-relaxed text-paper/70 md:col-span-6 md:justify-self-end md:text-right">
-                  {v.detail}
-                </span>
-              </div>
-            ))}
-          </div>
+          </ol>
         </div>
       </section>
 
-      {/* ============ 03 — SELECTED WORK ============ */}
-      <section id="work" aria-labelledby="work-title" className="border-t border-line py-28">
-        <div className="container-site">
-          <div className="flex items-end justify-between">
-            <p className="label text-accent">03 / Selected work</p>
-            <Link href="/work" className="label text-mid hover:text-paper">
-              View all ↗
+      {/* ============ SELECTED WORK ============ */}
+      <section id="work" aria-labelledby="work-title" className="border-t border-line">
+        <div className="container-site py-20 md:py-24">
+          <div className="flex items-end justify-between gap-6">
+            <div className="max-w-2xl">
+              <p className="label text-accent">Selected work</p>
+              <h2 id="work-title" className="display-1 mt-4 text-[clamp(1.75rem,3.5vw,2.5rem)]">
+                Recent projects
+              </h2>
+            </div>
+            <Link href="/work" className="label hidden shrink-0 text-mut hover:text-ink sm:block">
+              View all →
             </Link>
           </div>
-          <h2 id="work-title" className="sr-only">
-            Selected projects
-          </h2>
 
-          <div className="mt-12 space-y-24">
-            {featured.map((p, i) => (
-              <article key={p.slug} className="work-item group grid grid-cols-1 gap-8 md:grid-cols-12">
-                <div className={`relative overflow-hidden bg-graphite md:col-span-7 ${i % 2 ? "md:order-2" : ""}`}>
-                  <Link href={`/work/${p.slug}`} aria-label={`${p.title} — case study`} className="block">
-                    {p.hero ? (
-                      <Image
-                        src={p.hero}
-                        alt={p.heroAlt}
-                        width={1200}
-                        height={900}
-                        sizes="(min-width:1024px) 58vw, 100vw"
-                        className="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out-expo group-hover:scale-[1.03]"
-                      />
-                    ) : (
-                      <div className="aspect-[4/3] w-full" />
-                    )}
-                  </Link>
-                  <span className="tnum display-1 pointer-events-none absolute -bottom-3 left-2 text-[6rem] text-paper/10 md:text-[9rem]" aria-hidden>
-                    0{i + 1}
-                  </span>
-                </div>
-                <div className={`flex flex-col justify-center md:col-span-5 ${i % 2 ? "md:order-1" : ""}`}>
-                  <p className="label text-mid">
+          <div className="mt-12 grid grid-cols-1 gap-x-8 gap-y-14 md:grid-cols-2">
+            {featured.map((p) => (
+              <article key={p.slug} className="group">
+                <Link href={`/work/${p.slug}`} aria-label={`${p.title} — case study`} className="block overflow-hidden rounded-2xl border border-line bg-surface">
+                  {p.hero ? (
+                    <Image
+                      src={p.hero}
+                      alt={p.heroAlt}
+                      width={1200}
+                      height={900}
+                      sizes="(min-width:768px) 46vw, 100vw"
+                      className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
+                    />
+                  ) : (
+                    <div className="aspect-[4/3] w-full bg-line" />
+                  )}
+                </Link>
+                <div className="mt-5">
+                  <p className="label text-mut">
                     {p.client} · {p.year}
                   </p>
-                  <h3 className="display-1 mt-3 text-[clamp(1.75rem,3.5vw,3rem)]">
-                    <Link href={`/work/${p.slug}`} className="hover:text-accent">
+                  <h3 className="font-display mt-2 text-xl font-semibold">
+                    <Link href={`/work/${p.slug}`} className="transition-colors group-hover:text-accent">
                       {p.title}
                     </Link>
                   </h3>
-                  <p className="mt-4 max-w-md text-sm leading-relaxed text-paper/70">{p.summary}</p>
-                  <ul className="mt-5 flex flex-wrap gap-2">
+                  <p className="mt-2 max-w-md text-sm leading-relaxed text-ink2">{p.summary}</p>
+                  <ul className="mt-4 flex flex-wrap gap-2">
                     {p.disciplines.slice(0, 3).map((d) => (
-                      <li key={d} className="label border border-line px-2 py-1 text-mid">
+                      <li key={d} className="label rounded-full border border-line px-2.5 py-1 text-mut">
                         {d}
                       </li>
                     ))}
                   </ul>
-                  <Link href={`/work/${p.slug}`} className="btn mt-8 w-fit">
-                    Case study ↗
-                  </Link>
                 </div>
               </article>
             ))}
@@ -197,21 +150,26 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============ 04 — RESULTS & PROOF ============ */}
+      {/* ============ RESULTS ============ */}
       {results && results.metrics.length > 0 && (
-        <section id="results" aria-labelledby="results-title" className="border-t border-line bg-paper text-carbon py-28">
-          <div className="container-site">
-            <p className="label text-accent">04 / Results</p>
-            <h2 id="results-title" className="display-1 mt-4 text-[clamp(2rem,5vw,4rem)]">
-              Proof, not promises.
-            </h2>
-            <div className="mt-14 grid grid-cols-1 gap-x-12 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+        <section id="results" aria-labelledby="results-title" className="border-t border-line bg-surface">
+          <div className="container-site py-20 md:py-24">
+            <div className="max-w-2xl">
+              <p className="label text-accent">Results</p>
+              <h2 id="results-title" className="display-1 mt-4 text-[clamp(1.75rem,3.5vw,2.5rem)]">
+                Proof, not promises
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-ink2">
+                Verified outcomes from recent e-commerce and growth engagements.
+              </p>
+            </div>
+            <div className="mt-12 grid grid-cols-1 gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
               {results.metrics.map((m) => (
-                <figure key={`${m.client}-${m.value}`} className="result-item border-t-2 border-carbon/80 pt-5">
-                  <figcaption className="label text-carbon/60">{m.client}</figcaption>
-                  <p className="tnum display-hero mt-2 text-[clamp(3rem,8vw,6.5rem)] text-carbon">{m.value}</p>
-                  <p className="mt-2 text-sm font-medium uppercase tracking-wide text-carbon/80">{m.label}</p>
-                  {m.project ? <p className="mt-1 text-xs text-carbon/50">{m.project}</p> : null}
+                <figure key={`${m.client}-${m.value}`} className="border-t border-line pt-5">
+                  <p className="tnum display-hero text-[clamp(2.5rem,5vw,3.75rem)] text-ink">{m.value}</p>
+                  <p className="mt-2 text-sm font-medium text-ink">{m.label}</p>
+                  <figcaption className="label mt-3 text-mut">{m.client}</figcaption>
+                  {m.project ? <p className="mt-1 text-xs text-mut">{m.project}</p> : null}
                 </figure>
               ))}
             </div>
@@ -219,58 +177,48 @@ export default function HomePage() {
         </section>
       )}
 
-      {/* ============ 05 — CAPABILITIES ============ */}
-      <section id="capabilities" aria-labelledby="cap-title" className="border-t border-line py-28">
-        <div className="container-site">
-          <p className="label text-accent">05 / Capabilities</p>
-          <h2 id="cap-title" className="sr-only">
-            Grow, build, connect, position
-          </h2>
-          <div className="mt-12 space-y-0">
-            {services.map((s) => (
-              <Link
-                key={s.slug}
-                href={`/services/${s.slug}`}
-                className="cap-row group grid grid-cols-12 items-baseline gap-4 border-b border-line py-6 transition-colors hover:bg-graphite/40"
-              >
-                <span className="tnum label col-span-2 text-accent md:col-span-1">{s.n}</span>
-                <span className="display-1 col-span-10 text-[clamp(1.75rem,5vw,4rem)] group-hover:text-accent md:col-span-4">
-                  {s.title}
-                </span>
-                <span className="col-span-12 text-sm text-paper/60 md:col-span-6 md:text-right">
-                  {s.slug === "ecommerce" && "E-commerce strategy · Conversion · Retention · Lifecycle"}
-                  {s.slug === "web-design-development" && "Web design · Development · Migrations · Integrations"}
-                  {s.slug === "marketing-systems" && "CRM · Automation · Workflows · Integrations"}
-                  {s.slug === "aeo" && "AEO · AI search · SEO · Brand"}
-                </span>
-                <span className="hidden text-right text-accent md:col-span-1 md:block" aria-hidden>
-                  →
-                </span>
+      {/* ============ SERVICES ============ */}
+      <section id="services" aria-labelledby="services-title" className="border-t border-line">
+        <div className="container-site py-20 md:py-24">
+          <div className="max-w-2xl">
+            <p className="label text-accent">Services</p>
+            <h2 id="services-title" className="display-1 mt-4 text-[clamp(1.75rem,3.5vw,2.5rem)]">
+              What I do
+            </h2>
+          </div>
+          <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2">
+            {services.map((s, i) => (
+              <Link key={s.slug} href={`/services/${s.slug}`} className="group bg-surface p-7 transition-colors hover:bg-bg">
+                <div className="flex items-baseline justify-between gap-4">
+                  <span className="tnum label text-mut">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="text-mut transition-transform duration-300 group-hover:translate-x-1 group-hover:text-ink" aria-hidden>
+                    →
+                  </span>
+                </div>
+                <p className="font-display mt-4 text-xl font-semibold">{s.title}</p>
+                <p className="mt-2 text-sm leading-relaxed text-ink2">{s.summary}</p>
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ============ 06 — TOOL & PLATFORM INDEX ============ */}
-      <section id="tools" aria-labelledby="tools-title" className="border-t border-line py-28">
-        <div className="container-site grid grid-cols-1 gap-12 md:grid-cols-12">
-          <div className="md:col-span-4">
-            <p className="display-hero jg-stroke text-[10rem] leading-none md:text-[14rem]" aria-hidden>
-              JG
-            </p>
-            <p className="label mt-4 text-accent">06 / Tools & platforms</p>
-            <h2 id="tools-title" className="mt-4 max-w-xs text-xl font-semibold leading-snug">
-              The systems I implement and connect.
+      {/* ============ TOOLS ============ */}
+      <section id="tools" aria-labelledby="tools-title" className="border-t border-line">
+        <div className="container-site py-20 md:py-24">
+          <div className="max-w-2xl">
+            <p className="label text-accent">Tools & platforms</p>
+            <h2 id="tools-title" className="display-1 mt-4 text-[clamp(1.75rem,3.5vw,2.5rem)]">
+              The systems I implement and connect
             </h2>
           </div>
-          <div className="md:col-span-8">
+          <div className="mt-12 space-y-10">
             {TOOL_INDEX.map((group) => (
-              <div key={group.category} className="tool-group border-b border-line py-6">
-                <p className="label text-mid">{group.category}</p>
-                <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3">
+              <div key={group.category} className="grid grid-cols-1 gap-4 border-t border-line pt-6 md:grid-cols-12">
+                <p className="label text-mut md:col-span-3">{group.category}</p>
+                <ul className="flex flex-wrap gap-2 md:col-span-9">
                   {group.items.map((t) => (
-                    <li key={t} className="tool-row font-display text-2xl font-bold text-paper/85 md:text-3xl">
+                    <li key={t} className="rounded-full border border-line bg-surface px-3.5 py-1.5 text-sm font-medium text-ink">
                       {t}
                     </li>
                   ))}
@@ -281,67 +229,63 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============ 07 — ABOUT (teaser) ============ */}
-      <section id="about" aria-labelledby="about-title" className="border-t border-line py-28">
-        <div className="container-site grid grid-cols-1 items-center gap-12 md:grid-cols-12">
-          <div className="relative md:col-span-5">
-            <div className="overflow-hidden bg-graphite">
+      {/* ============ ABOUT (teaser) ============ */}
+      <section id="about" aria-labelledby="about-title" className="border-t border-line bg-surface">
+        <div className="container-site grid grid-cols-1 items-center gap-14 py-20 md:py-24 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <figure className="overflow-hidden rounded-2xl border border-line">
               <Image
                 src="/images/portrait.jpg"
                 alt={`Portrait of ${settings.name}`}
                 width={1000}
                 height={1000}
                 sizes="(min-width:1024px) 40vw, 100vw"
-                className="aspect-square w-full object-cover grayscale"
+                className="aspect-[4/5] w-full object-cover"
               />
-            </div>
-            <p className="display-hero jg-stroke pointer-events-none absolute -right-4 -top-8 text-[7rem]" aria-hidden>
-              J
-            </p>
+            </figure>
           </div>
-          <div className="md:col-span-7">
-            <p className="label text-accent">07 / About</p>
-            <h2 id="about-title" className="display-1 mt-4 text-[clamp(2rem,5vw,4rem)]">
-              One practice.
-              <br />
-              Multiple disciplines.
+          <div className="lg:col-span-7">
+            <p className="label text-accent">About</p>
+            <h2 id="about-title" className="display-1 mt-4 text-[clamp(1.75rem,3.5vw,2.5rem)]">
+              One practice. Multiple disciplines.
             </h2>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-paper/80">
-              My work sits between strategy, creative direction, technology, and operations. I&rsquo;m most
-              useful when a project crosses departmental boundaries and needs one person who can
+            <p className="mt-6 max-w-xl text-base leading-relaxed text-ink2">
+              My work sits between strategy, creative direction, technology, and operations. I&rsquo;m
+              most useful when a project crosses departmental boundaries and needs one person who can
               understand the strategy, execute the experience, connect the supporting systems, and
               communicate with both creative and technical teams.
             </p>
             <Link href="/about" className="btn mt-8">
-              More about me ↗
+              More about me
             </Link>
           </div>
         </div>
       </section>
 
-      {/* ============ 08 — INSIGHTS (teaser) ============ */}
-      <section id="insights" aria-labelledby="insights-title" className="border-t border-line py-28">
-        <div className="container-site">
-          <div className="flex items-end justify-between">
-            <p className="label text-accent">08 / Insights</p>
-            <Link href="/insights" className="label text-mid hover:text-paper">
-              All articles ↗
+      {/* ============ INSIGHTS (teaser) ============ */}
+      <section id="insights" aria-labelledby="insights-title" className="border-t border-line">
+        <div className="container-site py-20 md:py-24">
+          <div className="flex items-end justify-between gap-6">
+            <div className="max-w-2xl">
+              <p className="label text-accent">Insights</p>
+              <h2 id="insights-title" className="display-1 mt-4 text-[clamp(1.75rem,3.5vw,2.5rem)]">
+                Latest writing
+              </h2>
+            </div>
+            <Link href="/insights" className="label hidden shrink-0 text-mut hover:text-ink sm:block">
+              All articles →
             </Link>
           </div>
-          <h2 id="insights-title" className="sr-only">
-            Latest insights
-          </h2>
-          <ul className="mt-10 divide-y divide-line border-y border-line">
+          <ul className="mt-12 divide-y divide-line border-y border-line">
             {latestArticles.map((a) => (
               <li key={a.slug}>
-                <Link href={`/insights/${a.slug}`} className="group grid grid-cols-12 items-baseline gap-4 py-6 hover:bg-graphite/40">
-                  <span className="label col-span-12 text-mid md:col-span-2">
-                    {new Date(a.date).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" })}
-                  </span>
-                  <span className="col-span-12 font-display text-xl font-bold group-hover:text-accent md:col-span-8 md:text-2xl">
+                <Link href={`/insights/${a.slug}`} className="group flex flex-wrap items-baseline justify-between gap-x-8 gap-y-1 py-5">
+                  <span className="font-display max-w-2xl text-lg font-medium transition-colors group-hover:text-accent">
                     {a.title}
                   </span>
-                  <span className="label col-span-12 text-mid md:col-span-2 md:text-right">{a.readingTime} min</span>
+                  <span className="label shrink-0 text-mut">
+                    {new Date(a.date).toLocaleDateString("en-US", { year: "numeric", month: "short" })} · {a.readingTime} min
+                  </span>
                 </Link>
               </li>
             ))}
@@ -349,35 +293,30 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ============ 09 — FINAL CONTACT SCENE ============ */}
-      <section id="contact-scene" aria-labelledby="contact-title" className="relative overflow-hidden border-t border-line py-32">
-        <p className="display-hero jg-stroke pointer-events-none absolute -bottom-24 right-0 text-[28rem] leading-none" aria-hidden>
-          G
-        </p>
-        <div className="container-site relative">
-          <h2 id="contact-title" className="display-hero text-[clamp(2.5rem,8vw,7.5rem)]">
-            Have a project
-            <br />
-            that needs to work
-            <br />
-            as one system?
-          </h2>
-          <p className="mt-6 max-w-lg text-base leading-relaxed text-paper/80 md:text-lg">
-            Tell me what you are trying to build, improve, connect, or launch.
-          </p>
-          <div className="mt-10 flex flex-wrap gap-4">
-            <Link href="/contact" className="btn btn-solid">
-              Start a project ↗
-            </Link>
-            <a href={`mailto:${settings.email}`} className="btn">
-              Email
-            </a>
-            <a href={settings.linkedinUrl} target="_blank" rel="noopener noreferrer" className="btn">
-              LinkedIn ↗
-            </a>
+      {/* ============ CONTACT CTA ============ */}
+      <section id="contact-scene" aria-labelledby="contact-title" className="border-t border-line bg-surface">
+        <div className="container-site py-20 md:py-28">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 id="contact-title" className="display-1 text-[clamp(2rem,4.5vw,3.25rem)]">
+              Have a project that needs to work as one system<span className="text-accent">?</span>
+            </h2>
+            <p className="mx-auto mt-5 max-w-md text-base leading-relaxed text-ink2">
+              Tell me what you are trying to build, improve, connect, or launch.
+            </p>
+            <div className="mt-9 flex flex-wrap justify-center gap-3">
+              <Link href="/contact" className="btn btn-solid">
+                Start a project
+              </Link>
+              <a href={`mailto:${settings.email}`} className="btn">
+                Email
+              </a>
+              <a href={settings.linkedinUrl} target="_blank" rel="noopener noreferrer" className="btn">
+                LinkedIn
+              </a>
+            </div>
           </div>
         </div>
       </section>
-    </HomeClient>
+    </>
   );
 }

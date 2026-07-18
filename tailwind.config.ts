@@ -5,12 +5,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        carbon: "#0A0A09",
-        paper: "#F2F0E9",
+        bg: "#F5F4F0",
+        surface: "#FFFFFF",
+        ink: "#161613",
+        ink2: "#55554D",
+        mut: "#8B8B80",
+        line: "#E4E3DC",
+        accent: "#C2542B",
+        // legacy aliases kept for deep pages still on the old tokens
+        carbon: "#161613",
+        paper: "#F5F4F0",
         graphite: "#222220",
-        mid: "#A8A8A0",
-        line: "#393936",
-        accent: "#FF4D22",
+        mid: "#8B8B80",
       },
       fontFamily: {
         display: ["var(--font-archivo)", "Archivo", "system-ui", "sans-serif"],

@@ -36,7 +36,7 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
           <h1 className="display-1 mt-4 text-[clamp(2.25rem,6vw,5rem)]">{project.title}</h1>
           <ul className="mt-6 flex flex-wrap gap-2">
             {project.disciplines.map((d) => (
-              <li key={d} className="label border border-line px-2.5 py-1 text-mid">
+              <li key={d} className="label border border-line px-2.5 py-1 text-mut">
                 {d}
               </li>
             ))}
@@ -45,7 +45,7 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
 
         {/* 3: Hero media */}
         {project.hero ? (
-          <figure className="mt-12 overflow-hidden bg-graphite">
+          <figure className="mt-12 overflow-hidden bg-line">
             <Image
               src={project.hero}
               alt={project.heroAlt}
@@ -61,9 +61,9 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
         {/* 4: Summary */}
         <section className="mt-16 grid grid-cols-1 gap-10 md:grid-cols-12" aria-label="Summary">
           <div className="md:col-span-4">
-            <p className="label text-mid">Overview</p>
+            <p className="label text-mut">Overview</p>
           </div>
-          <p className="text-balance text-xl leading-relaxed text-paper/90 md:col-span-8 md:text-2xl">
+          <p className="text-balance text-xl leading-relaxed text-ink2 md:col-span-8 md:text-2xl">
             {project.summary}
           </p>
         </section>
@@ -73,13 +73,13 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
           {project.challenge ? (
             <section aria-label="Challenge">
               <h2 className="label text-accent">Challenge</h2>
-              <p className="mt-4 leading-relaxed text-paper/80">{project.challenge}</p>
+              <p className="mt-4 leading-relaxed text-ink2">{project.challenge}</p>
             </section>
           ) : null}
           {project.role ? (
             <section aria-label="Role">
               <h2 className="label text-accent">Role</h2>
-              <p className="mt-4 leading-relaxed text-paper/80">{project.role}</p>
+              <p className="mt-4 leading-relaxed text-ink2">{project.role}</p>
             </section>
           ) : null}
           {project.approach.length > 0 ? (
@@ -87,8 +87,8 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
               <h2 className="label text-accent">Approach</h2>
               <ul className="mt-4 space-y-2">
                 {project.approach.map((a, i) => (
-                  <li key={i} className="flex gap-3 leading-relaxed text-paper/80">
-                    <span className="tnum text-mid">0{i + 1}</span>
+                  <li key={i} className="flex gap-3 leading-relaxed text-ink2">
+                    <span className="tnum text-mut">0{i + 1}</span>
                     <span>{a}</span>
                   </li>
                 ))}
@@ -102,7 +102,7 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
                   <h2 className="label text-accent">Deliverables</h2>
                   <ul className="mt-4 flex flex-wrap gap-2">
                     {project.deliverables.map((d) => (
-                      <li key={d} className="border border-line px-3 py-1.5 text-sm text-paper/80">
+                      <li key={d} className="border border-line px-3 py-1.5 text-sm text-ink2">
                         {d}
                       </li>
                     ))}
@@ -114,7 +114,7 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
                   <h2 className="label mt-8 text-accent">Tools & platforms</h2>
                   <ul className="mt-4 flex flex-wrap gap-2">
                     {project.tools.map((t) => (
-                      <li key={t} className="border border-line px-3 py-1.5 text-sm text-mid">
+                      <li key={t} className="border border-line px-3 py-1.5 text-sm text-mut">
                         {t}
                       </li>
                     ))}
@@ -131,7 +131,7 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
               {project.gallery.map((g, i) => (
                 <figure key={i} className={i % 3 === 0 ? "sm:col-span-2" : ""}>
-                  <div className="overflow-hidden bg-graphite">
+                  <div className="overflow-hidden bg-line">
                     <Image
                       src={g.src}
                       alt={g.alt}
@@ -141,7 +141,7 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
                       className="w-full object-cover"
                     />
                   </div>
-                  {g.caption ? <figcaption className="mt-2 text-xs text-mid">{g.caption}</figcaption> : null}
+                  {g.caption ? <figcaption className="mt-2 text-xs text-mut">{g.caption}</figcaption> : null}
                 </figure>
               ))}
             </div>
@@ -156,11 +156,11 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
               {project.metrics.map((m) => (
                 <figure key={`${m.client}-${m.value}`} className="border-t-2 border-accent pt-4">
                   <p className="tnum display-hero text-[clamp(2.5rem,6vw,4.5rem)]">{m.value}</p>
-                  <figcaption className="mt-2 text-sm font-medium uppercase tracking-wide text-paper/85">
+                  <figcaption className="mt-2 text-sm font-medium uppercase tracking-wide text-ink2">
                     {m.label}
                   </figcaption>
-                  <p className="label mt-2 text-mid">{m.client}</p>
-                  {m.period ? <p className="mt-1 text-xs text-mid">{m.period}</p> : null}
+                  <p className="label mt-2 text-mut">{m.client}</p>
+                  {m.period ? <p className="mt-1 text-xs text-mut">{m.period}</p> : null}
                 </figure>
               ))}
             </div>
@@ -170,7 +170,7 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
         {/* Outcome */}
         {project.outcome ? (
           <section className="mt-16" aria-label="Outcome">
-            <blockquote className="border-l-2 border-accent pl-6 text-xl italic leading-relaxed text-paper/90 md:text-2xl">
+            <blockquote className="border-l-2 border-accent pl-6 text-xl italic leading-relaxed text-ink2 md:text-2xl">
               {project.outcome}
             </blockquote>
           </section>
@@ -179,16 +179,16 @@ export default function CaseStudy({ project, next }: { project: Project; next?: 
         {/* 13-14: Next project + contact CTA */}
         <div className="mt-20 grid grid-cols-1 gap-6 border-t border-line pt-12 md:grid-cols-2">
           {next ? (
-            <Link href={`/work/${next.slug}`} className="group block border border-line p-8 hover:bg-graphite/40">
-              <p className="label text-mid">Next project</p>
+            <Link href={`/work/${next.slug}`} className="group block border border-line p-8 hover:bg-surface">
+              <p className="label text-mut">Next project</p>
               <p className="display-1 mt-4 text-3xl group-hover:text-accent md:text-4xl">{next.title}</p>
               <p className="label mt-3 text-accent">View case study →</p>
             </Link>
           ) : (
             <div />
           )}
-          <Link href="/contact" className="group block bg-paper p-8 text-carbon hover:bg-accent">
-            <p className="label text-carbon/60">Have a similar project?</p>
+          <Link href="/contact" className="group block bg-surface p-8 text-ink hover:bg-accent">
+            <p className="label text-mut">Have a similar project?</p>
             <p className="display-1 mt-4 text-3xl md:text-4xl">Start a project ↗</p>
           </Link>
         </div>

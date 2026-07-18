@@ -10,7 +10,7 @@ export default function ProjectCard({ project, priority = false }: { project: Pr
   return (
     <article className="group">
       <Link href={`/work/${project.slug}`} className="block" aria-label={`${project.title} — case study`}>
-        <div className="relative overflow-hidden bg-graphite">
+        <div className="relative overflow-hidden bg-line">
           {project.hero ? (
             <Image
               src={project.hero}
@@ -30,12 +30,12 @@ export default function ProjectCard({ project, priority = false }: { project: Pr
             <h3 className="font-display text-xl font-bold leading-tight group-hover:text-accent">
               {project.title}
             </h3>
-            <p className="label mt-2 text-mid">
+            <p className="label mt-2 text-mut">
               {project.client} · {project.year}
             </p>
             <ul className="mt-3 flex flex-wrap gap-2">
               {project.disciplines.slice(0, 3).map((d) => (
-                <li key={d} className="text-xs text-mid">
+                <li key={d} className="text-xs text-mut">
                   {d}
                 </li>
               ))}

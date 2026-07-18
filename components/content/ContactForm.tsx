@@ -64,16 +64,16 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="border border-line bg-graphite/30 p-10" role="status" tabIndex={-1} ref={statusRef as React.RefObject<HTMLDivElement>}>
+      <div className="border border-line bg-surface p-10" role="status" tabIndex={-1} ref={statusRef as React.RefObject<HTMLDivElement>}>
         <p className="display-1 text-3xl text-accent">Message sent.</p>
-        <p className="mt-4 max-w-md leading-relaxed text-paper/80">
+        <p className="mt-4 max-w-md leading-relaxed text-ink2">
           Thanks for reaching out. I&rsquo;ll get back to you within one to two business days.
         </p>
       </div>
     );
   }
 
-  const field = "w-full border border-line bg-transparent px-3 py-2.5 text-sm text-paper placeholder:text-mid focus:border-accent";
+  const field = "w-full border border-line bg-transparent px-3 py-2.5 text-sm text-ink placeholder:text-mut focus:border-accent";
   const err = (k: string) =>
     errors[k] ? (
       <p className="mt-1 text-xs text-accent" role="alert">
@@ -96,14 +96,14 @@ export default function ContactForm() {
 
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         <div>
-          <label htmlFor="name" className="label mb-2 block text-mid">
+          <label htmlFor="name" className="label mb-2 block text-mut">
             Name <span className="text-accent">*</span>
           </label>
           <input id="name" name="name" type="text" required autoComplete="name" className={field} aria-invalid={!!errors.name} />
           {err("name")}
         </div>
         <div>
-          <label htmlFor="email" className="label mb-2 block text-mid">
+          <label htmlFor="email" className="label mb-2 block text-mut">
             Email <span className="text-accent">*</span>
           </label>
           <input id="email" name="email" type="email" required autoComplete="email" className={field} aria-invalid={!!errors.email} />
@@ -112,14 +112,14 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="company" className="label mb-2 block text-mid">
+        <label htmlFor="company" className="label mb-2 block text-mut">
           Company or organization
         </label>
         <input id="company" name="company" type="text" autoComplete="organization" className={field} />
       </div>
 
       <div>
-        <label htmlFor="goal" className="label mb-2 block text-mid">
+        <label htmlFor="goal" className="label mb-2 block text-mut">
           What are you trying to accomplish? <span className="text-accent">*</span>
         </label>
         <textarea
@@ -135,7 +135,7 @@ export default function ContactForm() {
       </div>
 
       <fieldset>
-        <legend className="label mb-3 text-mid">Relevant services</legend>
+        <legend className="label mb-3 text-mut">Relevant services</legend>
         <div className="flex flex-wrap gap-2">
           {SERVICE_OPTIONS.map((s) => {
             const active = services.includes(s);
@@ -146,7 +146,7 @@ export default function ContactForm() {
                 aria-pressed={active}
                 onClick={() => toggleService(s)}
                 className={`label border px-3 py-2 transition-colors ${
-                  active ? "border-accent bg-accent text-carbon" : "border-line text-mid hover:text-paper"
+                  active ? "border-accent bg-accent text-ink" : "border-line text-mut hover:text-ink"
                 }`}
               >
                 {s}
@@ -158,7 +158,7 @@ export default function ContactForm() {
 
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         <div>
-          <label htmlFor="budget" className="label mb-2 block text-mid">
+          <label htmlFor="budget" className="label mb-2 block text-mut">
             Approximate budget range
           </label>
           <select id="budget" name="budget" className={field} defaultValue="">
@@ -173,7 +173,7 @@ export default function ContactForm() {
           </select>
         </div>
         <div>
-          <label htmlFor="timing" className="label mb-2 block text-mid">
+          <label htmlFor="timing" className="label mb-2 block text-mut">
             Desired timing
           </label>
           <select id="timing" name="timing" className={field} defaultValue="">
@@ -190,7 +190,7 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="referral" className="label mb-2 block text-mid">
+        <label htmlFor="referral" className="label mb-2 block text-mut">
           How did you hear about me?
         </label>
         <input id="referral" name="referral" type="text" className={field} />
@@ -206,7 +206,7 @@ export default function ContactForm() {
           </p>
         )}
       </div>
-      <p className="text-xs text-mid">
+      <p className="text-xs text-mut">
         No newsletters, no spam — your message goes straight to my inbox.
       </p>
     </form>

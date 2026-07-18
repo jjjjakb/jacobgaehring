@@ -32,36 +32,36 @@ export default function ContactPage() {
               <br />
               project
             </h1>
-            <p className="mt-6 max-w-md text-base leading-relaxed text-paper/75">
+            <p className="mt-6 max-w-md text-base leading-relaxed text-ink2">
               Tell me what you are trying to build, improve, connect, or launch. The more specific
               you can be about the objective and the constraints, the faster we can get to work.
             </p>
 
             <div className="mt-12 space-y-8 border-t border-line pt-10">
               <div>
-                <p className="label text-mid">Prefer email?</p>
+                <p className="label text-mut">Prefer email?</p>
                 <a href={`mailto:${s.email}`} className="mt-2 block text-xl font-semibold underline underline-offset-4 hover:text-accent">
                   {s.email}
                 </a>
               </div>
               <div>
-                <p className="label text-mid">Elsewhere</p>
+                <p className="label text-mut">Elsewhere</p>
                 <ul className="mt-2 space-y-2">
                   <li>
-                    <a href={s.linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-paper/85 underline underline-offset-4 hover:text-accent">
+                    <a href={s.linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-ink2 underline underline-offset-4 hover:text-accent">
                       LinkedIn ↗
                     </a>
                   </li>
                   {s.bookingUrl ? (
                     <li>
-                      <a href={s.bookingUrl} target="_blank" rel="noopener noreferrer" className="text-paper/85 underline underline-offset-4 hover:text-accent">
+                      <a href={s.bookingUrl} target="_blank" rel="noopener noreferrer" className="text-ink2 underline underline-offset-4 hover:text-accent">
                         Book a call ↗
                       </a>
                     </li>
                   ) : null}
                   {s.resumeUrl ? (
                     <li>
-                      <a href={s.resumeUrl} className="text-paper/85 underline underline-offset-4 hover:text-accent">
+                      <a href={s.resumeUrl} className="text-ink2 underline underline-offset-4 hover:text-accent">
                         Download résumé
                       </a>
                     </li>
@@ -69,12 +69,12 @@ export default function ContactPage() {
                 </ul>
               </div>
               <div>
-                <p className="label text-mid">Status</p>
-                <p className="mt-2 flex items-center gap-2 text-paper/85">
+                <p className="label text-mut">Status</p>
+                <p className="mt-2 flex items-center gap-2 text-ink2">
                   <span className="h-2 w-2 rounded-full bg-accent" aria-hidden />
                   {s.availability}
                 </p>
-                <p className="mt-1 text-sm text-mid">{s.location}</p>
+                <p className="mt-1 text-sm text-mut">{s.location}</p>
               </div>
             </div>
           </div>

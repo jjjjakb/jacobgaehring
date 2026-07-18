@@ -54,7 +54,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           <h1 className="display-1 mt-4 text-[clamp(1.9rem,4.5vw,3.5rem)] leading-tight">
             {article.title}
           </h1>
-          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-line pb-6 text-sm text-mid">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-line pb-6 text-sm text-mut">
             <span>By {article.author}</span>
             <span>
               Published{" "}
@@ -88,16 +88,16 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
                 <li key={r.slug}>
                   <Link href={`/insights/${r.slug}`} className="group flex items-baseline justify-between gap-4">
                     <span className="font-display text-lg font-bold group-hover:text-accent">{r.title}</span>
-                    <span className="label shrink-0 text-mid">{r.readingTime} min</span>
+                    <span className="label shrink-0 text-mut">{r.readingTime} min</span>
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="mt-12 bg-paper p-8 text-carbon">
+          <div className="mt-12 bg-surface p-8 text-ink">
             <p className="display-1 text-2xl">Have a project that needs to work as one system?</p>
-            <Link href="/contact" className="btn mt-6 border-carbon text-carbon hover:bg-carbon hover:text-paper">
+            <Link href="/contact" className="btn mt-6 border-ink text-ink hover:bg-bg hover:text-ink">
               Start a project ↗
             </Link>
           </div>

@@ -36,7 +36,7 @@ export default function WorkPage({ searchParams }: { searchParams: { f?: string 
           <br />
           work
         </h1>
-        <p className="mt-6 max-w-xl text-base leading-relaxed text-paper/70">
+        <p className="mt-6 max-w-xl text-base leading-relaxed text-ink2">
           Case studies across e-commerce, web, CRM and automation, branding, design, and
           photography. Filter by discipline.
         </p>
@@ -49,7 +49,7 @@ export default function WorkPage({ searchParams }: { searchParams: { f?: string 
             <Link
               href="/work"
               aria-current={!active ? "true" : undefined}
-              className={`label border px-3 py-2 ${!active ? "border-accent text-accent" : "border-line text-mid hover:text-paper"}`}
+              className={`label border px-3 py-2 ${!active ? "border-accent text-accent" : "border-line text-mut hover:text-ink"}`}
             >
               All
             </Link>
@@ -60,7 +60,7 @@ export default function WorkPage({ searchParams }: { searchParams: { f?: string 
                 href={`/work?f=${encodeURIComponent(d)}`}
                 aria-current={active === d ? "true" : undefined}
                 className={`label border px-3 py-2 ${
-                  active === d ? "border-accent text-accent" : "border-line text-mid hover:text-paper"
+                  active === d ? "border-accent text-accent" : "border-line text-mut hover:text-ink"
                 }`}
               >
                 {d}
@@ -71,12 +71,12 @@ export default function WorkPage({ searchParams }: { searchParams: { f?: string 
       </nav>
 
       <section className="container-site py-16" aria-label="Projects">
-        <p className="label mb-10 text-mid" role="status">
+        <p className="label mb-10 text-mut" role="status">
           {filtered.length} {filtered.length === 1 ? "project" : "projects"}
           {active ? ` · ${active}` : ""}
         </p>
         {filtered.length === 0 ? (
-          <p className="text-mid">No projects in this discipline yet.</p>
+          <p className="text-mut">No projects in this discipline yet.</p>
         ) : (
           <div className="grid grid-cols-1 gap-x-8 gap-y-16 md:grid-cols-12">
             {filtered.map((p, i) => (

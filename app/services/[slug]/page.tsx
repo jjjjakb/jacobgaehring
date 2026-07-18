@@ -36,10 +36,10 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           <div className="md:col-span-7">
             <p className="tnum label text-accent">{service.index} / {service.title}</p>
             <h1 className="display-hero mt-4 text-[clamp(2.75rem,9vw,8rem)]">{service.title}</h1>
-            <p className="mt-4 max-w-md text-lg font-medium text-paper/85">{service.tagline}</p>
+            <p className="mt-4 max-w-md text-lg font-medium text-ink2">{service.tagline}</p>
           </div>
           <div className="flex items-end md:col-span-5">
-            <p className="max-w-md leading-relaxed text-paper/75">{service.summary}</p>
+            <p className="max-w-md leading-relaxed text-ink2">{service.summary}</p>
           </div>
         </header>
 
@@ -50,7 +50,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
           </div>
           <ul className="grid grid-cols-1 gap-px bg-line sm:grid-cols-2 md:col-span-8">
             {service.capabilities.map((c) => (
-              <li key={c} className="bg-carbon p-5 font-display text-xl font-bold">
+              <li key={c} className="bg-bg p-5 font-display text-xl font-bold">
                 {c}
               </li>
             ))}
@@ -64,9 +64,9 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
             <ol className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-4">
               {service.process.map((p, i) => (
                 <li key={p.step} className="border-t-2 border-line pt-4">
-                  <p className="tnum label text-mid">0{i + 1}</p>
+                  <p className="tnum label text-mut">0{i + 1}</p>
                   <p className="display-1 mt-2 text-2xl">{p.step}</p>
-                  <p className="mt-3 text-sm leading-relaxed text-paper/70">{p.detail}</p>
+                  <p className="mt-3 text-sm leading-relaxed text-ink2">{p.detail}</p>
                 </li>
               ))}
             </ol>
@@ -83,7 +83,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
                   <summary className="cursor-pointer font-display text-lg font-bold marker:text-accent">
                     {f.q}
                   </summary>
-                  <p className="mt-3 leading-relaxed text-paper/75">{f.a}</p>
+                  <p className="mt-3 leading-relaxed text-ink2">{f.a}</p>
                 </details>
               ))}
             </div>
@@ -92,12 +92,12 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
 
         {/* CTA */}
         <section className="py-16">
-          <div className="bg-paper p-10 text-carbon md:p-16">
+          <div className="bg-surface p-10 text-ink md:p-16">
             <h2 className="display-1 text-[clamp(1.75rem,4vw,3rem)]">{service.cta}</h2>
-            <p className="mt-4 max-w-lg text-carbon/75">
+            <p className="mt-4 max-w-lg text-mut">
               Tell me what you are trying to build, improve, connect, or launch.
             </p>
-            <Link href="/contact" className="btn mt-8 border-carbon text-carbon hover:bg-carbon hover:text-paper">
+            <Link href="/contact" className="btn mt-8 border-ink text-ink hover:bg-bg hover:text-ink">
               {service.cta} ↗
             </Link>
           </div>

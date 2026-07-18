@@ -54,45 +54,39 @@ export default function SiteNav() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled ? "bg-carbon/85 backdrop-blur-sm" : "bg-transparent"
-      } border-b border-line/60`}
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-200 ${
+        scrolled ? "border-line bg-bg/90 backdrop-blur-md" : "border-transparent bg-transparent"
+      }`}
     >
       <div className="container-site flex h-[var(--nav-h)] items-center justify-between gap-6">
-        {/* JG mark = home */}
+        {/* Wordmark = home */}
         <Link
           href="/"
           aria-label="Jacob Gaehring — home"
-          className="font-display text-2xl font-extrabold leading-none tracking-tight"
+          className="font-display text-lg font-semibold tracking-tight"
         >
-          JG<span className="text-accent">.</span>
+          Jacob Gaehring<span className="text-accent">.</span>
         </Link>
 
         {/* Desktop nav */}
         <nav aria-label="Primary" className="hidden md:block">
-          <ul className="flex items-center gap-8">
+          <ul className="flex items-center gap-7">
             {settings.nav.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
-                  className={`label relative pb-1 transition-colors ${
-                    isActive(item.href) ? "text-paper" : "text-mid hover:text-paper"
+                  className={`text-sm font-medium transition-colors ${
+                    isActive(item.href) ? "text-ink" : "text-mut hover:text-ink"
                   }`}
                 >
                   {item.label}
-                  <span
-                    aria-hidden
-                    className={`absolute -bottom-0.5 left-0 h-px bg-accent transition-all duration-300 ${
-                      isActive(item.href) ? "w-full" : "w-0"
-                    }`}
-                  />
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/contact" className="btn btn-solid !py-2.5 !px-4">
-                Start a project ↗
+              <Link href="/contact" className="btn btn-solid !py-2 !px-4 !text-[0.8125rem]">
+                Start a project
               </Link>
             </li>
           </ul>
@@ -106,11 +100,11 @@ export default function SiteNav() {
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
-          className="md:hidden flex flex-col justify-center gap-1.5 p-2"
+          className="flex flex-col justify-center gap-1.5 p-2 md:hidden"
         >
-          <span className={`block h-0.5 w-6 bg-paper transition-transform ${open ? "translate-y-2 rotate-45" : ""}`} />
-          <span className={`block h-0.5 w-6 bg-paper transition-opacity ${open ? "opacity-0" : ""}`} />
-          <span className={`block h-0.5 w-6 bg-paper transition-transform ${open ? "-translate-y-2 -rotate-45" : ""}`} />
+          <span className={`block h-0.5 w-6 bg-ink transition-transform ${open ? "translate-y-2 rotate-45" : ""}`} />
+          <span className={`block h-0.5 w-6 bg-ink transition-opacity ${open ? "opacity-0" : ""}`} />
+          <span className={`block h-0.5 w-6 bg-ink transition-transform ${open ? "-translate-y-2 -rotate-45" : ""}`} />
         </button>
       </div>
 
@@ -121,17 +115,19 @@ export default function SiteNav() {
         role="dialog"
         aria-modal="true"
         aria-label="Menu"
-        className={`md:hidden fixed inset-0 top-[var(--nav-h)] bg-carbon transition-opacity duration-300 ${
-          open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+        className={`fixed inset-0 top-[var(--nav-h)] bg-bg transition-opacity duration-200 md:hidden ${
+          open ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
         }`}
       >
-        <nav aria-label="Mobile" className="container-site pt-10">
-          <ul className="space-y-2">
+        <nav aria-label="Mobile" className="container-site pt-8">
+          <ul className="space-y-1">
             {settings.nav.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className={`display-1 block py-3 text-5xl ${isActive(item.href) ? "text-accent" : "text-paper"}`}
+                  className={`font-display block border-b border-line py-4 text-2xl font-semibold ${
+                    isActive(item.href) ? "text-accent" : "text-ink"
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -139,13 +135,13 @@ export default function SiteNav() {
             ))}
             <li className="pt-6">
               <Link href="/contact" className="btn btn-solid">
-                Start a project ↗
+                Start a project
               </Link>
             </li>
           </ul>
-          <div className="mt-12 border-t border-line pt-6">
-            <p className="label text-mid">{settings.availability}</p>
-            <a href={`mailto:${settings.email}`} className="mt-2 block text-lg underline underline-offset-4">
+          <div className="mt-10">
+            <p className="label text-mut">{settings.availability}</p>
+            <a href={`mailto:${settings.email}`} className="mt-2 block text-base text-ink underline underline-offset-4">
               {settings.email}
             </a>
           </div>
